@@ -4,10 +4,34 @@ android {
     compileSdk 36
     buildToolsVersion "36.0.0"
     defaultConfig { applicationId 'com.inkora.app'; minSdk 26; targetSdk 36; versionCode 72; versionName '0.9.40' }
+
+    signingConfigs {
+        release {
+            def ksPath = System.getenv("KEYSTORE_FILE")
+            if (ksPath != null && !ksPath.isEmpty()) {
+                storeFile file(ksPath)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            def ksPath = System.getenv("KEYSTORE_FILE")
+            if (ksPath != null && !ksPath.isEmpty()) {
+                signingConfig signingConfigs.release
+            }
+            minifyEnabled false
+        }
+    }
+
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
     sourceSets { main.java.srcDirs += '../core-ink/src/main/java' }
 }
 
 dependencies {
     implementation "com.google.mlkit:translate:17.0.3"
- implementation fileTree(dir: "libs", include: ["*.aar", "*.jar"]) }
+    implementation fileTree(dir: "libs", include: ["*.aar", "*.jar"])
+}

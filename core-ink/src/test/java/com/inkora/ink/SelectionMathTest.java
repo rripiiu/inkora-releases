@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class SelectionMathTest {public static void main(String[] a){if(!SelectionMath.crosses(0,0,100,0,50,-5,50,5,0))throw new AssertionError("crossing");if(!SelectionMath.crosses(0,0,100,0,50,2,50,4,3))throw new AssertionError("width");if(SelectionMath.crosses(0,0,100,0,50,20,50,30,3))throw new AssertionError("miss");System.out.println("PASS: segment crossing, stroke radius, miss");}}

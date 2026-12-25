@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class MathExpressionTest {static void test(String e,double x){if(Math.abs(MathExpression.calculate(e,true)-x)>1e-8)throw new AssertionError(e);}public static void main(String[] args){test("2+3*4",14);test("-2^2",-4);test("2^3^2",512);test("sin(30)+sqrt(9)",3.5);test("log(100)",2);try{MathExpression.calculate("1/0",false);throw new AssertionError("undefined accepted");}catch(IllegalArgumentException expected){}System.out.println("PASS: calculator precedence, powers, functions, degrees, invalid result");}}

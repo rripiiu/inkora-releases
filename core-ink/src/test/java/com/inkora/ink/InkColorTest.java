@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class InkColorTest{public static void main(String[] args){int[] colors={0xffff0000,0xff000000,0xffffffff,0xff0000ff,0xff00ff00,0xff800080,0x6600ff00};for(int c:colors)if(InkColor.exact(c)!=c)throw new AssertionError();if(InkColor.hsv(255,0,1,1)!=0xffff0000||InkColor.hsv(255,120,1,1)!=0xff00ff00||InkColor.hsv(255,240,1,1)!=0xff0000ff||InkColor.hsv(102,0,0,0)!=0x66000000||InkColor.hsv(255,300,1,.5f)!=0xff800080)throw new AssertionError();System.out.println("PASS: exact RGB/HEX values and HSV primaries, purple, opacity");}}

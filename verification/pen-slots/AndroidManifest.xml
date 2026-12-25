@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.inkora.penslotstest">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="30" />
+    <application android:label="INKORA pen slot verification" />
+    <instrumentation android:name=".PenSlotProbe" android:targetPackage="com.inkora.app" />
+</manifest>

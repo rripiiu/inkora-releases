@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class PaperSizeTest {public static void main(String[] args){if(PaperSize.logical(210)!=800||PaperSize.logical(297)!=1131||PaperSize.points(210)!=595||PaperSize.points(297)!=842||PaperSize.points(215.9f)!=612||PaperSize.points(279.4f)!=792)throw new AssertionError();try{PaperSize.logical(Float.NaN);throw new AssertionError();}catch(IllegalArgumentException expected){}System.out.println("PASS: standard A4/Letter physical dimensions and validated custom dimensions");}}

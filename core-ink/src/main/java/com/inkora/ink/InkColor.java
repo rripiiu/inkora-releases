@@ -1,0 +1,3 @@
+package com.inkora.ink;
+/** RGB/HSV conversion preserving the independently selected alpha. */
+public final class InkColor {private InkColor(){}public static int hsv(int alpha,float h,float s,float v){h=((h%360)+360)%360;s=Math.max(0,Math.min(1,s));v=Math.max(0,Math.min(1,v));float c=v*s,x=c*(1-Math.abs((h/60)%2-1)),m=v-c,r=0,g=0,b=0;int sector=(int)(h/60);switch(sector){case 0:r=c;g=x;break;case 1:r=x;g=c;break;case 2:g=c;b=x;break;case 3:g=x;b=c;break;case 4:r=x;b=c;break;default:r=c;b=x;}return (alpha&255)<<24|Math.round((r+m)*255)<<16|Math.round((g+m)*255)<<8|Math.round((b+m)*255);}public static int exact(int stored){return stored;}}

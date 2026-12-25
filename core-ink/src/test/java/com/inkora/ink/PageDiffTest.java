@@ -1,0 +1,3 @@
+package com.inkora.ink;
+import java.util.*;
+public final class PageDiffTest {public static void main(String[] args){List<List<Object>> old=new ArrayList<>(),next=new ArrayList<>();for(int p=0;p<500;p++){List<Object> page=new ArrayList<>();for(int i=0;i<20;i++)page.add(new Object());old.add(page);next.add(new ArrayList<>(page));}next.get(311).add(new Object());int dirty=0;for(int i=0;i<next.size();i++)if(PageDiff.changed(old,next,i))dirty++;if(dirty!=1||!PageDiff.changed(null,next,0))throw new AssertionError("dirty page planner");System.out.println("PASS: 500 pages, 10000 committed stroke references, one dirty page");}}

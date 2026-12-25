@@ -1,0 +1,1413 @@
+Source,Original line,English or key,Arabic,Vector ID,Assignment
+ColorStudio.java,18,Pinned color ,اللون المثبت ,PinnedColors,explicit audit refinement
+ColorStudio.java,19,Color Studio,استوديو الألوان,Palette,explicit
+ColorStudio.java,19,Sample,التقاط,Pipette,explicit audit refinement
+ColorStudio.java,21,Previous color,اللون السابق,,unmapped label (may be explanatory text)
+ColorStudio.java,21,Current color; hold to drag,اللون الحالي؛ اضغط مطولاً للسحب,,unmapped label (may be explanatory text)
+ColorStudio.java,23,Palettes,لوحات,Palette,explicit audit refinement
+ColorStudio.java,23,Wheel,عجلة,,unmapped label (may be explanatory text)
+ColorStudio.java,23,Recent,حديثة,,unmapped label (may be explanatory text)
+ColorStudio.java,24,Opacity,الشفافية,Blend,explicit
+ColorStudio.java,25,"Pinned colors · tap slot, or drop color onto it",الألوان المثبتة · اختر خانة أو اسحب اللون إليها,,unmapped label (may be explanatory text)
+ColorStudio.java,26,Save color,حفظ اللون,Save,explicit audit refinement
+ColorStudio.java,26,Reset,إعادة ضبط,ListRestart,explicit
+ColorStudio.java,26,Cancel,إلغاء,X,explicit
+ColorStudio.java,26,Apply,تطبيق,Check,explicit
+ColorStudio.java,26,Invalid color,لون غير صالح,,unmapped label (may be explanatory text)
+ColorStudio.java,31,Clear history,مسح السجل,History,explicit audit refinement
+ColorStudio.java,31,Save current to favorites,حفظ اللون الحالي في المفضلة,Star,explicit audit refinement
+ColorStudio.java,31,Legacy favorites,المفضلة السابقة,,unmapped label (may be explanatory text)
+ColorStudio.java,31,Saturation,التشبع,,unmapped label (may be explanatory text)
+ColorStudio.java,31,Brightness,السطوع,,unmapped label (may be explanatory text)
+ColorStudio.java,31,Red,أحمر,,unmapped label (may be explanatory text)
+ColorStudio.java,31,Green,أخضر,,unmapped label (may be explanatory text)
+ColorStudio.java,31,Blue,أزرق,,unmapped label (may be explanatory text)
+ColorStudio.java,31,"Red, Green, Blue (0–255)",أحمر، أخضر، أزرق (0–255),,unmapped label (may be explanatory text)
+ColorStudio.java,32,Premium collection · duplicate to edit,مجموعة مميزة · انسخها للتعديل,,unmapped label (may be explanatory text)
+ColorStudio.java,32,Global palette,لوحة عامة,,unmapped label (may be explanatory text)
+ColorStudio.java,32,Document palette,لوحة المستند,Palette,explicit audit refinement
+ColorStudio.java,32,Tap to apply · hold for options,اضغط للتطبيق · اضغط مطولاً للخيارات,,unmapped label (may be explanatory text)
+ColorStudio.java,32,Finish reorder,إنهاء الترتيب,ToolbarOrder,explicit audit refinement
+ColorStudio.java,32,Reorder colors (drag),ترتيب الألوان بالسحب,ToolbarOrder,explicit audit refinement
+ColorStudio.java,32,New palette,لوحة جديدة,CirclePlus,explicit
+ColorStudio.java,32,Extract from image,استخراج من صورة,Pipette,explicit audit refinement
+ColorStudio.java,33,No colors yet · save or drag a color,لا توجد ألوان بعد · احفظ لوناً أو اسحبه,,unmapped label (may be explanatory text)
+ColorStudio.java,33,Previous,السابق,,unmapped label (may be explanatory text)
+ColorStudio.java,33,Next,التالي,ChevronRight,explicit
+ColorStudio.java,36,Preview / adjust,معاينة / تعديل,,unmapped label (may be explanatory text)
+ColorStudio.java,36,Save to palette,حفظ في لوحة,Save,explicit audit refinement
+ColorStudio.java,36,Pin color,تثبيت اللون,Pin,explicit audit refinement
+ColorStudio.java,36,Edit / name color,تعديل / تسمية,,unmapped label (may be explanatory text)
+ColorStudio.java,36,Remove color,إزالة اللون,DropletOff,explicit
+ColorStudio.java,36,Pin to slot,تثبيت في خانة,Pin,explicit audit refinement
+ColorStudio.java,36,Duplicate a collection to edit it,انسخ المجموعة لتعديلها,,unmapped label (may be explanatory text)
+ColorStudio.java,37,Optional name,اسم اختياري,,unmapped label (may be explanatory text)
+ColorStudio.java,37,Edit color,تعديل اللون,Palette,explicit audit refinement
+ColorStudio.java,37,Save,حفظ,Save,explicit
+ColorStudio.java,37,Cancel,إلغاء,X,explicit
+ColorStudio.java,40,Document,المستند,,unmapped label (may be explanatory text)
+ColorStudio.java,40,Palettes,لوحات الألوان,Palette,explicit audit refinement
+ColorStudio.java,41,Palette name,اسم اللوحة,,unmapped label (may be explanatory text)
+ColorStudio.java,41,Only this document,هذا المستند فقط,,unmapped label (may be explanatory text)
+ColorStudio.java,41,New palette,لوحة جديدة,CirclePlus,explicit
+ColorStudio.java,41,Create,إنشاء,Plus,explicit
+ColorStudio.java,41,Cancel,إلغاء,X,explicit
+ColorStudio.java,42,New palette,لوحة جديدة,CirclePlus,explicit
+ColorStudio.java,42,Save color to palette,حفظ اللون في لوحة,Save,explicit audit refinement
+ColorStudio.java,43,Assign to document,تعيين للمستند,,unmapped label (may be explanatory text)
+ColorStudio.java,43,Use globally,استخدام عام,,unmapped label (may be explanatory text)
+ColorStudio.java,43,Duplicate,نسخ اللوحة,CopyPlus,explicit
+ColorStudio.java,43,Rename,إعادة تسمية,FilePenLine,explicit
+ColorStudio.java,43,Delete,حذف,Trash2,explicit
+ColorStudio.java,43,Export palette,تصدير اللوحة,,unmapped label (may be explanatory text)
+ColorStudio.java,43,Import palettes,استيراد اللوحات,FileDown,explicit audit refinement
+ColorStudio.java,43,Back up all palettes,نسخ جميع اللوحات,DatabaseBackup,explicit audit refinement
+ColorStudio.java,43,Share palette,مشاركة اللوحة,Share2,explicit audit refinement
+ColorStudio.java,43,Duplicate as a global palette first,انسخها كلوحة عامة أولاً,,unmapped label (may be explanatory text)
+ColorStudio.java,43,Copy,نسخة,Copy,explicit
+ColorStudio.java,43,Rename palette,إعادة تسمية اللوحة,FilePenLine,explicit
+ColorStudio.java,43,Save,حفظ,Save,explicit
+ColorStudio.java,43,Cancel,إلغاء,X,explicit
+ColorStudio.java,43,Delete palette?,حذف اللوحة؟,,unmapped label (may be explanatory text)
+ColorStudio.java,43,Delete,حذف,Trash2,explicit
+ColorStudio.java,43,Cancel,إلغاء,X,explicit
+ColorStudio.java,43,Built-in collections cannot be edited,لا يمكن تعديل المجموعات المدمجة,,unmapped label (may be explanatory text)
+CoverStudio.java,27,Notebook covers,أغلفة الدفاتر,,unmapped label (may be explanatory text)
+CoverStudio.java,27,Close,إغلاق,X,explicit
+CoverStudio.java,29,Classic,كلاسيكي,,unmapped label (may be explanatory text)
+CoverStudio.java,29,Editorial,تحريري,,unmapped label (may be explanatory text)
+CoverStudio.java,29,Textile,نسيجي,,unmapped label (may be explanatory text)
+CoverStudio.java,31,Solid custom color,لون مخصص سادة,,unmapped label (may be explanatory text)
+CoverStudio.java,31,No cover · first page,بدون غلاف · الصفحة الأولى,,unmapped label (may be explanatory text)
+CoverStudio.java,34,Notebook cover,غلاف الدفتر,BookImage,explicit
+CoverStudio.java,34,Choose cover,اختيار غلاف,,unmapped label (may be explanatory text)
+CoverStudio.java,34,Custom color,لون مخصص,Palette,explicit
+CoverStudio.java,34,Custom image,صورة مخصصة,,unmapped label (may be explanatory text)
+CoverStudio.java,34,Show / hide cover title,إظهار / إخفاء عنوان الغلاف,,unmapped label (may be explanatory text)
+CoverStudio.java,34,First-page preview,معاينة الصفحة الأولى,,unmapped label (may be explanatory text)
+CoverStudio.java,34,Cover color,لون الغلاف,,unmapped label (may be explanatory text)
+CoverStudio.java,27,close,,X,direct icon
+CreationFab.java,15,Open Split View,فتح ملفين في عرض مقسّم,OpenTwo,explicit
+CreationFab.java,15,New notebook,دفتر جديد,BookPlus,explicit
+CreationFab.java,15,Infinite Canvas,لوحة لا نهائية,Infinity,explicit
+CreationFab.java,15,Quick note,ملاحظة سريعة,NotebookPen,explicit
+CreationFab.java,15,New folder,مجلد جديد,FolderPlus,explicit
+CreationFab.java,15,Import PDF,استيراد PDF,FileDown,explicit
+CreationFab.java,15,Import image,استيراد صورة,ImageDown,explicit
+CreationFab.java,15,Import INKORA notebook,استيراد دفتر إنكورا,BookDown,explicit
+CreationFab.java,18,Create,إنشاء,Plus,explicit
+CreationFab.java,23,Close creation menu,إغلاق قائمة الإنشاء,X,explicit audit refinement
+CreationFab.java,24,Create,إنشاء,Plus,explicit
+CreationFab.java,18,plus,,Plus,direct icon
+CreativeTools.java,25,Study Tape,شريط المذاكرة,StudyTape,explicit
+CreativeTools.java,25,Draw tape,رسم شريط,TapeDraw,explicit
+CreativeTools.java,25,Color / pattern / thickness,اللون / النمط / السماكة,,unmapped label (may be explanatory text)
+CreativeTools.java,25,Conceal page,إخفاء الصفحة,EyeOff,explicit audit refinement
+CreativeTools.java,25,Reveal page,كشف الصفحة,Eye,explicit audit refinement
+CreativeTools.java,25,Conceal document,إخفاء المستند,EyeOff,explicit audit refinement
+CreativeTools.java,25,Reveal document,كشف المستند,Eye,explicit audit refinement
+CreativeTools.java,25,Review session,جلسة مراجعة,ListChecks,explicit
+CreativeTools.java,26,Striped tape,شريط مخطط,,unmapped label (may be explanatory text)
+CreativeTools.java,26,Minimum thickness,السماكة الدنيا,,unmapped label (may be explanatory text)
+CreativeTools.java,26,Tape style,نمط الشريط,StudyTape,explicit audit refinement
+CreativeTools.java,26,Apply,تطبيق,Check,explicit
+CreativeTools.java,26,Cancel,إلغاء,X,explicit
+CreativeTools.java,29,Review finished,انتهت المراجعة,,unmapped label (may be explanatory text)
+CreativeTools.java,29,Correct: ,صحيح: ,,unmapped label (may be explanatory text)
+CreativeTools.java,29,Incorrect: ,خطأ: ,,unmapped label (may be explanatory text)
+CreativeTools.java,29,Done,تم,Check,explicit
+CreativeTools.java,29,Tap to reveal the answer,اضغط لكشف الإجابة,,unmapped label (may be explanatory text)
+CreativeTools.java,29,Active recall,الاسترجاع النشط,,unmapped label (may be explanatory text)
+CreativeTools.java,29,Correct,صحيح,,unmapped label (may be explanatory text)
+CreativeTools.java,29,Incorrect,خطأ,,unmapped label (may be explanatory text)
+CreativeTools.java,34,Study Tape,شريط المذاكرة,StudyTape,explicit
+CreativeTools.java,34,Move / resize,تحريك / تغيير الحجم,Move,explicit
+CreativeTools.java,34,Duplicate,تكرار,CopyPlus,explicit
+CreativeTools.java,34,Delete,حذف,Trash2,explicit
+CreativeTools.java,34,Reveal / conceal,كشف / إخفاء,StudyTape,explicit audit refinement
+CreativeTools.java,34,Width,العرض,,unmapped label (may be explanatory text)
+CreativeTools.java,34,Height,الارتفاع,,unmapped label (may be explanatory text)
+CreativeTools.java,34,Tape geometry,موضع الشريط,,unmapped label (may be explanatory text)
+CreativeTools.java,34,Apply,تطبيق,Check,explicit
+CreativeTools.java,34,Cancel,إلغاء,X,explicit
+CreativeTools.java,39,Page ,صفحة ,,unmapped label (may be explanatory text)
+CreativeTools.java,40,Smart Reference,مرجع ذكي,SmartReference,explicit
+CreativeTools.java,40,Capture region,التقاط منطقة,Scan,explicit
+CreativeTools.java,40,Paste copied reference,لصق المرجع المنسوخ,ClipboardPaste,explicit audit refinement
+CreativeTools.java,41,Copy,نسخ,Copy,explicit
+CreativeTools.java,41,Insert,إدراج,Plus,explicit
+CreativeTools.java,41,Linked,مرتبط,,unmapped label (may be explanatory text)
+CreativeTools.java,41,Source,المصدر,,unmapped label (may be explanatory text)
+CreativeTools.java,41,Drag,سحب,,unmapped label (may be explanatory text)
+CreativeTools.java,42,Hold and drag: ,اضغط واسحب: ,,unmapped label (may be explanatory text)
+CreativeTools.java,43,Insert into,إدراج في,,unmapped label (may be explanatory text)
+CreativeTools.java,43,Current pane,اللوحة الحالية,,unmapped label (may be explanatory text)
+CreativeTools.java,43,Other pane,اللوحة الأخرى,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Link destination,وجهة الرابط,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Page in this notebook,صفحة في هذا الدفتر,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Another document,مستند آخر,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Saved / copied reference,مرجع محفوظ / منسوخ,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Website,موقع إلكتروني,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Paste copied link,لصق رابط منسوخ,ClipboardPaste,explicit audit refinement
+CreativeTools.java,47,Copied link,رابط منسوخ,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Documents,المستندات,Files,explicit
+CreativeTools.java,47,Copied reference,المرجع المنسوخ,,unmapped label (may be explanatory text)
+CreativeTools.java,47,References,المراجع,,unmapped label (may be explanatory text)
+CreativeTools.java,47,Website link,رابط موقع,Globe,explicit
+CreativeTools.java,47,Save,حفظ,Save,explicit
+CreativeTools.java,47,Cancel,إلغاء,X,explicit
+CreativeTools.java,48,Page ,صفحة ,,unmapped label (may be explanatory text)
+CreativeTools.java,50,Open link,فتح الرابط,ExternalLink,explicit
+CreativeTools.java,50,Open in Split View,فتح في عرض مقسّم,SplitTwo,explicit
+CreativeTools.java,50,Preview destination,معاينة الوجهة,Eye,explicit
+CreativeTools.java,50,Edit link,تعديل الرابط,SquarePen,explicit
+CreativeTools.java,50,Copy link,نسخ الرابط,Copy,explicit
+CreativeTools.java,50,Remove link,إزالة الرابط,Unlink,explicit
+CreativeTools.java,51,Page ,صفحة ,,unmapped label (may be explanatory text)
+CreativeTools.java,51,Source page unavailable,الصفحة المصدر غير متاحة,,unmapped label (may be explanatory text)
+CreativeTools.java,51,Source unavailable,المصدر غير متاح,,unmapped label (may be explanatory text)
+CreativeTools.java,51,Destination,الوجهة,,unmapped label (may be explanatory text)
+CreativeTools.java,51,Open,فتح,OpenDocument,explicit
+CreativeTools.java,51,Close,إغلاق,X,explicit
+CreativeTools.java,57,Play,تشغيل,Play,explicit
+CreativeTools.java,57,Pause,إيقاف,Pause,explicit
+CreativeTools.java,57,Play,تشغيل,Play,explicit
+CreativeTools.java,57,Restart,إعادة,ListRestart,explicit
+CreativeTools.java,57,Replay speed,سرعة العرض,,unmapped label (may be explanatory text)
+CreativeTools.java,57,Close,إغلاق,X,explicit
+CreativeTools.java,58,Approximate order,ترتيب تقريبي,,unmapped label (may be explanatory text)
+CreativeTools.java,58,Recorded timing,توقيت مسجل,,unmapped label (may be explanatory text)
+CreativeTools.java,59,Play,تشغيل,Play,explicit
+CreativeTools.java,64,Auto,تلقائي,,unmapped label (may be explanatory text)
+CreativeTools.java,64,Auto ✓,تلقائي ✓,,unmapped label (may be explanatory text)
+CreativeTools.java,64,Auto,تلقائي,,unmapped label (may be explanatory text)
+CreativeTools.java,64,Magnification,التكبير,,unmapped label (may be explanatory text)
+CreativeTools.java,64,Right to left,يمين إلى يسار,Languages,explicit audit refinement
+CreativeTools.java,64,Left to right,يسار إلى يمين,Languages,explicit audit refinement
+DocumentActions.java,15,Open,فتح,OpenDocument,explicit
+DocumentActions.java,15,Unpin,إلغاء التثبيت,PinOff,explicit
+DocumentActions.java,15,Pin,تثبيت,Pin,explicit
+DocumentActions.java,15,Rename,إعادة تسمية,FilePenLine,explicit
+DocumentActions.java,15,Move to folder,نقل إلى مجلد,FolderInput,explicit
+DocumentActions.java,15,Duplicate,تكرار,CopyPlus,explicit
+DocumentActions.java,15,Remove favorite,إزالة من المفضلة,StarOff,explicit
+DocumentActions.java,15,Add favorite,إضافة إلى المفضلة,Star,explicit
+DocumentActions.java,15,Share PDF,مشاركة PDF,Share2,explicit
+DocumentActions.java,15,Export PDF,تصدير PDF,FileUp,explicit
+DocumentActions.java,15,Export editable archive,تصدير أرشيف قابل للتحرير,FileArchive,explicit
+DocumentActions.java,15,Open in Split View,فتح في عرض مقسّم,SplitTwo,explicit
+DocumentActions.java,15,Select document,تحديد المستند,SquareCheck,explicit
+DocumentActions.java,15,Move to Trash,نقل إلى المحذوفات,Trash2,explicit
+DocumentActions.java,15,Notebook cover,غلاف الدفتر,BookImage,explicit
+DocumentActions.java,17,Rename document,إعادة تسمية المستند,FilePenLine,explicit audit refinement
+DocumentActions.java,17,Save,حفظ,Save,explicit
+DocumentActions.java,17,Cancel,إلغاء,X,explicit
+DocumentActions.java,31,Preparing document…,إعداد المستند…,,unmapped label (may be explanatory text)
+DocumentActions.java,35,Share document,مشاركة المستند,Share2,explicit audit refinement
+DocumentActions.java,35,Exported,تم التصدير,,unmapped label (may be explanatory text)
+DocumentPane.java,15,Previous page,السابق,ChevronLeft,explicit audit refinement
+DocumentPane.java,15,Next page,التالي,ChevronRight,explicit audit refinement
+DocumentPane.java,15,Canvas locks,أقفال اللوحة,Lock,explicit audit refinement
+DocumentPane.java,15,Pane view,عرض اللوحة,,unmapped label (may be explanatory text)
+DocumentPane.java,15,Pane controls,أدوات اللوحة,Ellipsis,explicit audit refinement
+DocumentPane.java,15,Pane controls,أدوات اللوحة,Ellipsis,explicit audit refinement
+DocumentPane.java,15,Previous page,السابق,ChevronLeft,explicit audit refinement
+DocumentPane.java,15,Next page,التالي,ChevronRight,explicit audit refinement
+DocumentPane.java,15,Canvas locks,أقفال اللوحة,Lock,explicit audit refinement
+DocumentPane.java,15,Page view,عرض الصفحة,,unmapped label (may be explanatory text)
+DocumentPane.java,15,Handwriting canvas,مساحة الكتابة,,unmapped label (may be explanatory text)
+DocumentPane.java,15,back,,ChevronLeft,direct icon
+DocumentPane.java,15,next,,ChevronRight,direct icon
+DocumentPane.java,15,lock,,Lock,direct icon
+DocumentPane.java,15,fit,,FitPage,direct icon
+DocumentPane.java,15,more,,Ellipsis,direct icon
+ElementsStudio.java,23,My elements,عناصري,,unmapped label (may be explanatory text)
+ElementsStudio.java,29,No editable content selected,لم يتم تحديد محتوى قابل للتحرير,,unmapped label (may be explanatory text)
+ElementsStudio.java,29,Element name,اسم العنصر,,unmapped label (may be explanatory text)
+ElementsStudio.java,29,Save as Element,حفظ كعنصر,ElementSave,explicit
+ElementsStudio.java,29,Save,حفظ,Save,explicit
+ElementsStudio.java,29,Untitled element,عنصر بلا عنوان,,unmapped label (may be explanatory text)
+ElementsStudio.java,29,Cancel,إلغاء,X,explicit
+ElementsStudio.java,34,Search elements,ابحث عن عنصر,Search,explicit audit refinement
+ElementsStudio.java,34,Collections,المجموعات,,unmapped label (may be explanatory text)
+ElementsStudio.java,34,Options,خيارات,Ellipsis,explicit audit refinement
+ElementsStudio.java,34,Capture editable region,التقاط منطقة قابلة للتحرير,SmartReference,explicit audit refinement
+ElementsStudio.java,34,Elements Studio,استوديو العناصر,ElementsStudio,explicit
+ElementsStudio.java,34,Close,إغلاق,X,explicit
+ElementsStudio.java,36,All collections,جميع المجموعات,,unmapped label (may be explanatory text)
+ElementsStudio.java,36,Collections,المجموعات,,unmapped label (may be explanatory text)
+ElementsStudio.java,37,Save,حفظ,Save,explicit
+ElementsStudio.java,37,Cancel,إلغاء,X,explicit
+ElementsStudio.java,38,Collections,المجموعات,,unmapped label (may be explanatory text)
+ElementsStudio.java,38,New collection,مجموعة جديدة,FolderPlus,explicit
+ElementsStudio.java,38,Rename collection,إعادة تسمية المجموعة,FolderCog,explicit
+ElementsStudio.java,38,Duplicate collection,نسخ المجموعة,CopyPlus,explicit
+ElementsStudio.java,38,Export collection,تصدير المجموعة,FolderUp,explicit
+ElementsStudio.java,38,Import collection,استيراد مجموعة,FolderDown,explicit
+ElementsStudio.java,38,New collection,مجموعة جديدة,FolderPlus,explicit
+ElementsStudio.java,38,Rename collection,إعادة تسمية المجموعة,FolderCog,explicit
+ElementsStudio.java,38,Duplicate collection,نسخ المجموعة,CopyPlus,explicit
+ElementsStudio.java,38,Select a custom collection,اختر مجموعة خاصة,,unmapped label (may be explanatory text)
+ElementsStudio.java,39,Insert,إدراج,Plus,explicit
+ElementsStudio.java,39,Favorite / unfavorite,إضافة / إزالة المفضلة,Star,explicit audit refinement
+ElementsStudio.java,39,Rename,إعادة تسمية,FilePenLine,explicit
+ElementsStudio.java,39,Move to collection,نقل إلى مجموعة,,unmapped label (may be explanatory text)
+ElementsStudio.java,39,Move earlier,نقل للأعلى,ArrowUp,explicit
+ElementsStudio.java,39,Move later,نقل للأسفل,ArrowDown,explicit
+ElementsStudio.java,39,Delete,حذف,Trash2,explicit
+ElementsStudio.java,39,Copy to custom collection,نسخ إلى مجموعة خاصة,Copy,explicit audit refinement
+ElementsStudio.java,39,Drag to page,سحب إلى الصفحة,,unmapped label (may be explanatory text)
+ElementsStudio.java,39,Element name,اسم العنصر,,unmapped label (may be explanatory text)
+ElementsStudio.java,39,Move to,نقل إلى,FolderInput,explicit audit refinement
+ElementsStudio.java,39,Delete element?,حذف العنصر؟,,unmapped label (may be explanatory text)
+ElementsStudio.java,39,Delete,حذف,Trash2,explicit
+ElementsStudio.java,39,Cancel,إلغاء,X,explicit
+ElementsStudio.java,41,Exported,تم التصدير,,unmapped label (may be explanatory text)
+ElementsStudio.java,34,more,,Ellipsis,direct icon
+EraserSettings.java,4,Diameter · ,القطر · ,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Diameter · ,القطر · ,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Small,صغير,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Medium,متوسط,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Large,كبير,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Screen-relative diameter,قطر ثابت على الشاشة,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Pressure-sensitive radius,قطر حساس للضغط,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Eraser mode,وضع الممحاة,,unmapped label (may be explanatory text)
+EraserSettings.java,4,Done,تم,Check,explicit
+EraserSettings.java,4,Eraser settings,إعدادات الممحاة,Eraser,explicit audit refinement
+EraserSettings.java,4,Done,تم,Check,explicit
+EraserSettings.java,5,Eraser mode,وضع الممحاة,,unmapped label (may be explanatory text)
+EraserSettings.java,5,Precision,دقيقة,,unmapped label (may be explanatory text)
+EraserSettings.java,5,Whole stroke,خط كامل,EraserWhole,explicit audit refinement
+EraserSettings.java,5,Highlighter only,تظليل فقط,EraserHighlighter,explicit audit refinement
+EraserSettings.java,5,Selective categories,فئات محددة,,unmapped label (may be explanatory text)
+EraserSettings.java,5,Segment eraser,مسح المقاطع,ErodeSegment,explicit
+EraserSettings.java,5,Handwriting,الكتابة,ScanText,explicit audit refinement
+EraserSettings.java,5,Highlighter,التظليل,Highlighter,explicit
+EraserSettings.java,5,Pencil,الرصاص,PenGraphite,explicit
+EraserSettings.java,5,Shapes,الأشكال,Shapes,explicit
+EraserSettings.java,5,Erase categories,فئات المسح,,unmapped label (may be explanatory text)
+EraserSettings.java,5,Apply,تطبيق,Check,explicit
+FloatingCalculator.java,6,Scientific calculator,آلة حاسبة علمية,Calculator,explicit audit refinement
+FloatingCalculator.java,8,Invalid,غير صالح,,unmapped label (may be explanatory text)
+FloatingCalculator.java,8,Calculation history,سجل العمليات,History,explicit audit refinement
+FloatingCalculator.java,8,No calculations yet,لا توجد عمليات بعد,,unmapped label (may be explanatory text)
+FloatingTools.java,16,Expand writing tools; drag to move,توسيع أدوات الكتابة؛ اسحب للتحريك,ToolbarCompact,explicit audit refinement
+FloatingTools.java,18,Active pen,القلم النشط,PenTool,explicit audit refinement
+FloatingTools.java,19,Highlighter,قلم التظليل,Highlighter,explicit
+FloatingTools.java,19,Eraser,الممحاة,Eraser,explicit audit refinement
+FloatingTools.java,19,Lasso,تحديد حر,Lasso,explicit audit refinement
+FloatingTools.java,19,Smart shapes,الأشكال الذكية,Shapes,explicit
+FloatingTools.java,19,Creative shortcut,اختصار إبداعي,CreativeShortcut,explicit
+FloatingTools.java,19,Pinned tool,أداة مثبتة,,unmapped label (may be explanatory text)
+FloatingTools.java,21,Thickness presets,السماكات المثبتة,Thickness,explicit
+FloatingTools.java,21,Undo,تراجع,UndoArc,explicit
+FloatingTools.java,21,Redo,إعادة,RedoArc,explicit
+FloatingTools.java,21,Tool Center,مركز الأدوات,ToolCenter,explicit
+FloatingTools.java,21,Collapse toolbar,تصغير الشريط,ChevronsDown,explicit
+FloatingTools.java,25,Move toolbar,تحريك شريط الأدوات,ToolbarPosition,explicit audit refinement
+FloatingTools.java,45,Creative tool shortcut,اختصار الأداة الإبداعية,QuickRadial,explicit audit refinement
+FloatingTools.java,45,Lasso,تحديد حر,Lasso,explicit audit refinement
+FloatingTools.java,45,Expand tools or drag,وسّع الأدوات أو اسحب,ToolbarCompact,explicit audit refinement
+FloatingTools.java,47,Pinned color ,اللون المثبت ,PinnedColors,explicit audit refinement
+FloatingTools.java,47,Thickness preset ,السماكة المثبتة ,,unmapped label (may be explanatory text)
+FloatingTools.java,16,ballpoint,,PenBall,direct icon
+FloatingTools.java,18,ballpoint,,PenBall,direct icon
+FloatingTools.java,19,highlight,,Highlighter,direct icon
+FloatingTools.java,19,eraser,,Eraser,direct icon
+FloatingTools.java,19,lasso,,Lasso,direct icon
+FloatingTools.java,19,shape,,Shapes,direct icon
+FloatingTools.java,19,star,,Star,direct icon
+FloatingTools.java,19,star,,Star,direct icon
+FloatingTools.java,21,width,,Thickness,direct icon
+FloatingTools.java,21,undo,,UndoArc,direct icon
+FloatingTools.java,21,redo,,RedoArc,direct icon
+FloatingTools.java,21,grid,,LayoutGrid,direct icon
+FloatingTools.java,21,collapse,,ChevronsDown,direct icon
+FloatingTools.java,25,grip,,GripVertical,direct icon
+FolderDeletion.java,15,Wait for the library to finish loading,انتظر اكتمال تحميل المكتبة,,unmapped label (may be explanatory text)
+FolderDeletion.java,19,Delete folder permanently?,حذف المجلد نهائياً؟,TrashPermanent,explicit audit refinement
+FolderDeletion.java,20,Folder: ,المجلد: ,,unmapped label (may be explanatory text)
+FolderDeletion.java,20,All subfolders and their ,سيُحذف كل مجلد فرعي و,,unmapped label (may be explanatory text)
+FolderDeletion.java,20," document(s), including deleted items, will be permanently removed from INKORA. This cannot be undone. Original imported files outside INKORA are not touched.", مستند من إنكورا نهائياً، بما فيها العناصر المحذوفة. لا يمكن التراجع عن ذلك. لن تُحذف الملفات الأصلية خارج إنكورا.,,unmapped label (may be explanatory text)
+FolderDeletion.java,21,Delete permanently,حذف نهائياً,TrashPermanent,explicit
+FolderDeletion.java,22,Cancel,إلغاء,X,explicit
+FolderDeletion.java,55,Folder permanently deleted,تم حذف المجلد نهائياً,,unmapped label (may be explanatory text)
+FolderNavigation.java,27,All folders,جميع المجلدات,,unmapped label (may be explanatory text)
+FolderNavigation.java,28,Root folder,المجلد الرئيسي,,unmapped label (may be explanatory text)
+FolderNavigation.java,30,No valid destination,لا توجد وجهة صالحة,,unmapped label (may be explanatory text)
+FolderNavigation.java,30,Destination folder,المجلد الوجهة,FolderInput,explicit audit refinement
+FolderNavigation.java,35,Rename folder,إعادة تسمية المجلد,FolderCog,explicit audit refinement
+FolderNavigation.java,35,Folder color,لون المجلد,Palette,explicit
+FolderNavigation.java,35,Folder icon,أيقونة المجلد,FolderCog,explicit
+FolderNavigation.java,35,Move folder,نقل المجلد,FolderInput,explicit audit refinement
+FolderNavigation.java,35,Select folder,تحديد المجلد,FolderSearch,explicit audit refinement
+FolderNavigation.java,35,Delete permanently,حذف نهائياً,TrashPermanent,explicit
+FolderNavigation.java,35,Folder details,تفاصيل المجلد,FolderCog,explicit audit refinement
+FolderNavigation.java,36,Folder color,لون المجلد,Palette,explicit
+FolderNavigation.java,37,Folder icon,أيقونة المجلد,FolderCog,explicit
+FolderNavigation.java,37,Folder,مجلد,,unmapped label (may be explanatory text)
+FolderNavigation.java,37,Book,كتاب,,unmapped label (may be explanatory text)
+FolderNavigation.java,37,Study,دراسة,GraduationCap,explicit
+FolderNavigation.java,37,Star,نجمة,,unmapped label (may be explanatory text)
+FolderNavigation.java,37,Home,منزل,House,explicit
+FolderNavigation.java,37,Image,صورة,,unmapped label (may be explanatory text)
+FolderNavigation.java,40,Rename folder,إعادة تسمية المجلد,FolderCog,explicit audit refinement
+FolderNavigation.java,40,Rename,إعادة تسمية,FilePenLine,explicit
+FolderNavigation.java,40,Invalid folder name,اسم المجلد غير صالح,,unmapped label (may be explanatory text)
+FolderNavigation.java,40,Cancel,إلغاء,X,explicit
+FolderNavigation.java,46,Updating folders…,تحديث المجلدات…,,unmapped label (may be explanatory text)
+FolderNavigation.java,73, items, عناصر,,unmapped label (may be explanatory text)
+FolderNavigation.java,73,Select items,تحديد عناصر,SquareCheck,explicit
+FolderNavigation.java,73, selected, محدد,,unmapped label (may be explanatory text)
+FolderNavigation.java,73,Move selected,نقل المحدد,FolderInput,explicit audit refinement
+FolderNavigation.java,73,Cancel selection,إلغاء التحديد,X,explicit audit refinement
+FolderNavigation.java,77,All folders,جميع المجلدات,,unmapped label (may be explanatory text)
+FolderNavigation.java,77,Parent folder,المجلد الأعلى,,unmapped label (may be explanatory text)
+FolderNavigation.java,77,All folders,جميع المجلدات,,unmapped label (may be explanatory text)
+FolderNavigation.java,77,Folder path,مسار المجلد,,unmapped label (may be explanatory text)
+FolderNavigation.java,77,Folder options,خيارات المجلد,Ellipsis,explicit audit refinement
+FolderNavigation.java,84,Hold to drag folder,اضغط مطولًا لسحب المجلد,,unmapped label (may be explanatory text)
+FolderNavigation.java,85, items, عناصر,,unmapped label (may be explanatory text)
+FolderNavigation.java,85,Folder options,خيارات المجلد,Ellipsis,explicit audit refinement
+FolderNavigation.java,86,", selected",، محدد,,unmapped label (may be explanatory text)
+FolderNavigation.java,94,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+FolderNavigation.java,94,Move to folder,نقل إلى مجلد,FolderInput,explicit
+FolderNavigation.java,94,Select document,تحديد المستند,SquareCheck,explicit
+FolderNavigation.java,95,Select document,تحديد المستند,SquareCheck,explicit
+FolderNavigation.java,95,Hold to drag document,اضغط مطولًا لسحب المستند,,unmapped label (may be explanatory text)
+FolderNavigation.java,73,check,,Check,direct icon
+FolderNavigation.java,73,folder,,Folder,direct icon
+FolderNavigation.java,73,close,,X,direct icon
+FolderNavigation.java,77,back,,ChevronLeft,direct icon
+FolderNavigation.java,77,more,,Ellipsis,direct icon
+ImageCrop.java,19,Cancel crop,إلغاء القص,X,explicit audit refinement
+ImageCrop.java,19,Crop image,قص الصورة,Crop,explicit
+ImageCrop.java,19,Nondestructive crop,قص غير إتلافي,Crop,explicit audit refinement
+ImageCrop.java,22,Aspect ratio,نسبة الأبعاد,Proportions,explicit audit refinement
+ImageCrop.java,22,Free,حر,,unmapped label (may be explanatory text)
+ImageCrop.java,22,Original,الأصل,,unmapped label (may be explanatory text)
+ImageCrop.java,24,Flip H,قلب أفقي,MoveHorizontal,explicit audit refinement
+ImageCrop.java,24,Flip V,قلب عمودي,MoveVertical,explicit audit refinement
+ImageCrop.java,24,Reset crop,إعادة ضبط القص,Crop,explicit audit refinement
+ImageCrop.java,25,Cancel,إلغاء,X,explicit
+ImageCrop.java,25,Done,تم,Check,explicit
+ImageCrop.java,19,back,,ChevronLeft,direct icon
+ImageEditor.java,35,Crop,قص,Crop,explicit
+ImageEditor.java,35,Rotate,تدوير,RotateCw,explicit audit refinement
+ImageEditor.java,35,Unlock,فتح,LockOpen,explicit audit refinement
+ImageEditor.java,35,Lock,قفل,Lock,explicit audit refinement
+ImageEditor.java,35,Duplicate,تكرار,CopyPlus,explicit
+ImageEditor.java,35,Delete,حذف,Trash2,explicit
+ImageEditor.java,35,More,المزيد,Ellipsis,explicit audit refinement
+ImageEditor.java,36,Image options,خيارات الصورة,Images,explicit
+ImageEditor.java,43,Image options,خيارات الصورة,Images,explicit
+ImageEditor.java,43,Crop,قص,Crop,explicit
+ImageEditor.java,43,Rotate 90°,تدوير ٩٠°,RotateCw,explicit audit refinement
+ImageEditor.java,43,Opacity,الشفافية,Blend,explicit
+ImageEditor.java,43,Layers,الطبقات,Layers,explicit
+ImageEditor.java,43,Unlock,فتح القفل,LockOpen,explicit audit refinement
+ImageEditor.java,43,Lock,قفل,Lock,explicit audit refinement
+ImageEditor.java,43,Duplicate,تكرار,CopyPlus,explicit
+ImageEditor.java,43,Delete,حذف,Trash2,explicit
+ImageEditor.java,43,Unlock aspect ratio,تحرير النسبة,LockOpen,explicit audit refinement
+ImageEditor.java,43,Lock aspect ratio,تثبيت النسبة,Proportions,explicit
+ImageEditor.java,43,Write on page,الكتابة على الصفحة,PenLine,explicit
+ImageEditor.java,43,Write attached ink,كتابة مرتبطة بالصورة,Link2,explicit
+ImageEditor.java,43,Ink begun on image moves with it,الحبر الذي يبدأ على الصورة يتحرك معها,,unmapped label (may be explanatory text)
+ImageEditor.java,43,Opacity,الشفافية,Blend,explicit
+ImageEditor.java,43,Done,تم,Check,explicit
+ImageEditor.java,43,Cancel,إلغاء,X,explicit
+ImageEditor.java,43,Image layers,طبقات الصور,,unmapped label (may be explanatory text)
+ImageEditor.java,43,Bring forward,تقديم,LayerForward,explicit
+ImageEditor.java,43,Send backward,تأخير,LayerBackward,explicit
+ImageEditor.java,43,Bring to front,إلى الأمام,BringToFront,explicit
+ImageEditor.java,43,Send to back,إلى الخلف,SendToBack,explicit
+IntelligentTools.java,28,Lecture recording,تسجيل المحاضرة,LectureReplay,explicit audit refinement
+IntelligentTools.java,28,Resume,استئناف,Play,explicit
+IntelligentTools.java,28,Pause,إيقاف مؤقت,Pause,explicit
+IntelligentTools.java,28,Stop recording,إنهاء التسجيل,Square,explicit
+IntelligentTools.java,28,Record lecture,تسجيل محاضرة,Mic,explicit
+IntelligentTools.java,28,Lecture Replay,إعادة المحاضرة,LectureReplay,explicit
+IntelligentTools.java,29,Lecture,محاضرة,,unmapped label (may be explanatory text)
+IntelligentTools.java,30,Lecture ,محاضرة ,,unmapped label (may be explanatory text)
+IntelligentTools.java,30,Name recording,اسم التسجيل,Mic,explicit audit refinement
+IntelligentTools.java,30,Cancel,إلغاء,X,explicit
+IntelligentTools.java,30,Record,تسجيل,Mic,explicit audit refinement
+IntelligentTools.java,31,Lecture,محاضرة,,unmapped label (may be explanatory text)
+IntelligentTools.java,31,Lecture,محاضرة,,unmapped label (may be explanatory text)
+IntelligentTools.java,32,Recording saved,تم حفظ التسجيل,,unmapped label (may be explanatory text)
+IntelligentTools.java,33,Play lecture,تشغيل المحاضرة,LectureReplay,explicit
+IntelligentTools.java,33,Rename,إعادة التسمية,FilePenLine,explicit
+IntelligentTools.java,33,Remove recording from notebook,إزالة التسجيل من الدفتر,Trash2,explicit
+IntelligentTools.java,33,Rename recording,إعادة تسمية التسجيل,FilePenLine,explicit
+IntelligentTools.java,33,Save,حفظ,Save,explicit
+IntelligentTools.java,33,Cancel,إلغاء,X,explicit
+IntelligentTools.java,33,Remove recording?,إزالة التسجيل؟,,unmapped label (may be explanatory text)
+IntelligentTools.java,33,Ink is preserved. The audio may be shared by another copy of this notebook.,سيبقى الحبر محفوظًا وقد تستخدم نسخة أخرى التسجيل.,,unmapped label (may be explanatory text)
+IntelligentTools.java,33,Cancel,إلغاء,X,explicit
+IntelligentTools.java,33,Remove,إزالة,Trash2,explicit
+IntelligentTools.java,37,Pause or resume,إيقاف واستئناف,Play,explicit audit refinement
+IntelligentTools.java,37,Rewind or fast forward,تقديم أو إرجاع,FastForward,explicit audit refinement
+IntelligentTools.java,37,Seek,انتقال,,unmapped label (may be explanatory text)
+IntelligentTools.java,37,Playback options,خيارات التشغيل,,unmapped label (may be explanatory text)
+IntelligentTools.java,37,Playback options,خيارات التشغيل,,unmapped label (may be explanatory text)
+IntelligentTools.java,37,Show complete ink,إظهار كل الحبر,Eye,explicit audit refinement
+IntelligentTools.java,37,Replay synchronized ink,إعادة الحبر المتزامن,InkReplay,explicit audit refinement
+IntelligentTools.java,37,Close playback,إغلاق التشغيل,X,explicit
+IntelligentTools.java,37,Stop recording,إنهاء التسجيل,Square,explicit
+IntelligentTools.java,43,Gesture · Exit,إيماءات · خروج,,unmapped label (may be explanatory text)
+IntelligentTools.java,43,Smart Pen Gestures,إيماءات القلم الذكية,SmartGestures,explicit
+IntelligentTools.java,43,Exit Gesture Mode,إنهاء وضع الإيماءات,SmartGestures,explicit audit refinement
+IntelligentTools.java,43,Enter Gesture Mode,تشغيل وضع الإيماءات,SmartGestures,explicit audit refinement
+IntelligentTools.java,43,Gesture settings,إعدادات الإيماءات,SmartGestures,explicit audit refinement
+IntelligentTools.java,43,Gesture Mode — stylus only,وضع الإيماءات — القلم فقط,,unmapped label (may be explanatory text)
+IntelligentTools.java,43,Normal ink,الحبر العادي,,unmapped label (may be explanatory text)
+IntelligentTools.java,44,Scribble to erase,خربشة للمسح,,unmapped label (may be explanatory text)
+IntelligentTools.java,44,Closed shape to select,شكل مغلق للتحديد,,unmapped label (may be explanatory text)
+IntelligentTools.java,44,Underline,تسطير,,unmapped label (may be explanatory text)
+IntelligentTools.java,44,Frame to highlight,إطار للتظليل,,unmapped label (may be explanatory text)
+IntelligentTools.java,44,Sensitivity,الحساسية,,unmapped label (may be explanatory text)
+IntelligentTools.java,44,Gesture settings,إعدادات الإيماءات,SmartGestures,explicit audit refinement
+IntelligentTools.java,44,Done,تم,Check,explicit
+IntelligentTools.java,48,Erase selected strokes?,مسح الخطوط المحددة؟,,unmapped label (may be explanatory text)
+IntelligentTools.java,48,Cancel,إلغاء,X,explicit
+IntelligentTools.java,48,Erase,مسح,Eraser,explicit audit refinement
+IntelligentTools.java,51,Select handwriting with Lasso first,حدد الكتابة بأداة التحديد أولًا,,unmapped label (may be explanatory text)
+IntelligentTools.java,51,Select a smaller handwriting region,حدد منطقة كتابة أصغر,,unmapped label (may be explanatory text)
+IntelligentTools.java,51,Recognizing selected ink…,جار التعرف على الحبر…,,unmapped label (may be explanatory text)
+IntelligentTools.java,52,Handwriting example saved,تم حفظ نموذج الكتابة,,unmapped label (may be explanatory text)
+IntelligentTools.java,52,Smart Math,الرياضيات الذكية,SquareRadical,explicit
+IntelligentTools.java,52,Handwriting Recognition,التعرف على الكتابة,ScanText,explicit
+IntelligentTools.java,52,Offline symbol recognition. Check the expression before solving.,تعرف محلي للرموز؛ تحقق من المعادلة قبل الحل.,,unmapped label (may be explanatory text)
+IntelligentTools.java,52,Offline print recognition: separated Latin capitals. Correct uncertain letters; Arabic can be taught as personal word examples.,تعرف محلي للأحرف اللاتينية الكبيرة المنفصلة. صحح الحروف؛ يمكن تعليم النظام نماذج كلمات عربية شخصية.,,unmapped label (may be explanatory text)
+IntelligentTools.java,53,Solve,حل,Equal,explicit
+IntelligentTools.java,53,Unsupported or invalid expression,تعبير غير صالح أو غير مدعوم,,unmapped label (may be explanatory text)
+IntelligentTools.java,53,Graph,رسم بياني,ChartSpline,explicit
+IntelligentTools.java,53,Insert result,إدراج الناتج,FilePlus,explicit
+IntelligentTools.java,54,Copy text,نسخ النص,Copy,explicit
+IntelligentTools.java,54,Insert editable text,إدراج نص قابل للتحرير,Type,explicit
+IntelligentTools.java,54,Teach this handwriting example,تعليم نموذج الكتابة,,unmapped label (may be explanatory text)
+IntelligentTools.java,54,Save to handwriting search,حفظ في بحث الكتابة,HandwritingSearch,explicit audit refinement
+IntelligentTools.java,54,Replace ink,استبدال الحبر,ScanText,explicit
+IntelligentTools.java,54,Replace selected ink?,استبدال الحبر المحدد؟,,unmapped label (may be explanatory text)
+IntelligentTools.java,54,Cancel,إلغاء,X,explicit
+IntelligentTools.java,54,Replace,استبدال,,unmapped label (may be explanatory text)
+IntelligentTools.java,54,Close,إغلاق,X,explicit
+IntelligentTools.java,56,Enter a function of x,أدخل دالة في x,,unmapped label (may be explanatory text)
+IntelligentTools.java,56,Range ±,نطاق ±,,unmapped label (may be explanatory text)
+IntelligentTools.java,56,Function graph,رسم الدالة,ChartSpline,explicit audit refinement
+IntelligentTools.java,56,Close,إغلاق,X,explicit
+IntelligentTools.java,56,Insert graph,إدراج الرسم,ChartSpline,explicit audit refinement
+IntelligentTools.java,57,Search recognized ink,بحث في الحبر المعترف به,HandwritingSearch,explicit audit refinement
+IntelligentTools.java,57,Current page only,الصفحة الحالية فقط,,unmapped label (may be explanatory text)
+IntelligentTools.java,57,Handwriting search,بحث الكتابة اليدوية,HandwritingSearch,explicit
+IntelligentTools.java,57,Cancel,إلغاء,X,explicit
+IntelligentTools.java,57,Search,بحث,Search,explicit
+IntelligentTools.java,57,No matched indexed ink,لا توجد نتائج مفهرسة,,unmapped label (may be explanatory text)
+IntelligentTools.java,57,Handwriting matches,نتائج الكتابة,HandwritingSearch,explicit audit refinement
+IntelligentTools.java,37,pause,,Pause,direct icon
+IntelligentTools.java,37,reset,,ListRestart,direct icon
+IntelligentTools.java,37,clock,,Timer,direct icon
+LibraryColorPicker.java,23,Fine tune,ضبط اللون,,unmapped label (may be explanatory text)
+LibraryColorPicker.java,24,Hue,درجة اللون,,unmapped label (may be explanatory text)
+LibraryColorPicker.java,24,Saturation,التشبع,,unmapped label (may be explanatory text)
+LibraryColorPicker.java,24,Brightness,السطوع,,unmapped label (may be explanatory text)
+LibraryColorPicker.java,26,Apply,تطبيق,Check,explicit
+LibraryColorPicker.java,26,Cancel,إلغاء,X,explicit
+LibraryFilters.java,8,All,الكل,,unmapped label (may be explanatory text)
+LibraryFilters.java,8,Notebooks,الدفاتر,,unmapped label (may be explanatory text)
+LibraryFilters.java,8,PDFs,ملفات PDF,,unmapped label (may be explanatory text)
+LibraryFilters.java,8,Infinite Canvas,لوحات لا نهائية,Infinity,explicit
+LibraryFilters.java,8,Favorites,المفضلة,Star,explicit
+LibraryHome.java,10,Continue studying,تابع الدراسة,Play,explicit audit refinement
+LibraryHome.java,10,Board,لوحة,Infinity,explicit audit refinement
+LibraryHome.java,10,Notebook,دفتر,NotebookText,explicit audit refinement
+LibraryHome.java,10, pages, صفحات,,unmapped label (may be explanatory text)
+LibraryHome.java,10,Continue,متابعة,Play,explicit audit refinement
+LibraryHome.java,10,Folders,المجلدات,Folder,explicit
+LibraryHome.java,10,Browse folders,تصفح المجلدات,FolderInput,explicit audit refinement
+LibraryHome.java,10,Pinned notebooks,الدفاتر المثبتة,,unmapped label (may be explanatory text)
+LibraryHome.java,11,CONTINUE WRITING,متابعة الكتابة,,unmapped label (may be explanatory text)
+LibraryHome.java,11,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+LibraryHome.java,13,Documents,المستندات,Files,explicit
+LibraryHome.java,13,Notebooks,الدفاتر,,unmapped label (may be explanatory text)
+LibraryHome.java,14,Infinite Canvas,لوحات لا نهائية,Infinity,explicit
+LibraryHome.java,14,PDF documents,مستندات PDF,,unmapped label (may be explanatory text)
+LibraryHome.java,15,Your ideas start here,أفكارك تبدأ هنا,,unmapped label (may be explanatory text)
+LibraryHome.java,15,Create a notebook or import a PDF to begin.,أنشئ دفترًا أو استورد PDF للبدء.,,unmapped label (may be explanatory text)
+LibraryHome.java,16,Loading documents…,جار تحميل المستندات…,,unmapped label (may be explanatory text)
+LibraryHome.java,18,Sort by,ترتيب حسب,ArrowDownAZ,explicit
+LibraryHome.java,18,Section default,ترتيب القسم الافتراضي,,unmapped label (may be explanatory text)
+LibraryHome.java,18,Name,الاسم,,unmapped label (may be explanatory text)
+LibraryHome.java,18,Created,الإنشاء,,unmapped label (may be explanatory text)
+LibraryHome.java,18,Last opened,آخر فتح,History,explicit
+LibraryHome.java,18,Modified,آخر تعديل,,unmapped label (may be explanatory text)
+LibraryHome.java,23,See more,عرض المزيد,,unmapped label (may be explanatory text)
+LibraryHome.java,25,Favorite,مفضل,Star,explicit audit refinement
+LibraryHome.java,25,Board,لوحة,Infinity,explicit audit refinement
+LibraryHome.java,25,Notebook,دفتر,NotebookText,explicit audit refinement
+LibraryHome.java,25, pages, صفحات,,unmapped label (may be explanatory text)
+LibraryHome.java,25, pages, صفحات,,unmapped label (may be explanatory text)
+LibraryHome.java,26,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+LibraryHome.java,26,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+LibraryHome.java,10,play,,Play,direct icon
+LibraryHome.java,10,folder,,Folder,direct icon
+LibraryHome.java,11,more,,Ellipsis,direct icon
+LibraryHome.java,15,book,,NotebookText,direct icon
+LibraryHome.java,26,more,,Ellipsis,direct icon
+LibraryHome.java,26,more,,Ellipsis,direct icon
+MainActivity.java,25,Reorder visible tools,ترتيب الأدوات الظاهرة,ToolbarOrder,explicit audit refinement
+MainActivity.java,25,Move earlier,نقل للأمام,ArrowUp,explicit
+MainActivity.java,25,Move later,نقل للخلف,ArrowDown,explicit
+MainActivity.java,26,Choose from gallery,اختيار من المعرض,Images,explicit
+MainActivity.java,26,Browse images,استعراض الصور,FolderSearch,explicit
+MainActivity.java,26,Take photo,التقاط صورة,Camera,explicit
+MainActivity.java,26,Paste image,لصق صورة,ClipboardPaste,explicit
+MainActivity.java,26,Select existing image,تحديد صورة موجودة,Images,explicit
+MainActivity.java,26,Insert image,إدراج صورة,ImagePlus,explicit
+MainActivity.java,27,Tap an image to edit,اضغط على صورة لتحريرها,,unmapped label (may be explanatory text)
+MainActivity.java,28,No photo returned,لم يتم استلام صورة,,unmapped label (may be explanatory text)
+MainActivity.java,30,Importing image…,جار استيراد الصورة…,,unmapped label (may be explanatory text)
+MainActivity.java,30,Original page is no longer open. Please insert again.,الصفحة الأصلية لم تعد مفتوحة. أدرج الصورة مجدداً.,,unmapped label (may be explanatory text)
+MainActivity.java,30,Could not import image,تعذر استيراد الصورة,,unmapped label (may be explanatory text)
+MainActivity.java,31,Clipboard does not contain a supported image,لا توجد صورة مدعومة في الحافظة,,unmapped label (may be explanatory text)
+MainActivity.java,39,Could not complete: ,تعذر إكمال العملية: ,,unmapped label (may be explanatory text)
+MainActivity.java,59,Home,الرئيسية,House,explicit
+MainActivity.java,59,Search,البحث,Search,explicit
+MainActivity.java,59,Projects,المشاريع,,unmapped label (may be explanatory text)
+MainActivity.java,59,Project,المشروع,,unmapped label (may be explanatory text)
+MainActivity.java,59,PDF documents,مستندات PDF,,unmapped label (may be explanatory text)
+MainActivity.java,59,Pinned,المثبتة,,unmapped label (may be explanatory text)
+MainActivity.java,59,Favorites,المفضلة,Star,explicit
+MainActivity.java,59,Trash,المحذوفات,Trash2,explicit
+MainActivity.java,59,Folders,المجلدات,Folder,explicit
+MainActivity.java,59,Home,الرئيسية,House,explicit
+MainActivity.java,59,Library,المكتبة,,unmapped label (may be explanatory text)
+MainActivity.java,70,Your Library,مكتبتك,,unmapped label (may be explanatory text)
+MainActivity.java,71,Your Library,مكتبتك,,unmapped label (may be explanatory text)
+MainActivity.java,78,Document,مستند,,unmapped label (may be explanatory text)
+MainActivity.java,78,Close tab,إغلاق التبويب,X,explicit
+MainActivity.java,78,Close tab ,إغلاق تبويب ,,unmapped label (may be explanatory text)
+MainActivity.java,78,Open another document,فتح مستند آخر,AppWindow,explicit
+MainActivity.java,78,All tabs,كل التبويبات,TabStack,explicit
+MainActivity.java,81,+ New notebook,+ دفتر جديد,,unmapped label (may be explanatory text)
+MainActivity.java,81,Import PDF,استيراد PDF,FileDown,explicit
+MainActivity.java,81,New folder,مجلد جديد,FolderPlus,explicit
+MainActivity.java,81,Continue · ,متابعة · ,,unmapped label (may be explanatory text)
+MainActivity.java,82,Pinned notebooks,الدفاتر المثبتة,,unmapped label (may be explanatory text)
+MainActivity.java,82, pages, صفحات,,unmapped label (may be explanatory text)
+MainActivity.java,84,Open in tab,فتح في تبويب,AppWindow,explicit
+MainActivity.java,84,Open beside on right,فتح بجانب المستند على اليمين,OpenTwo,explicit audit refinement
+MainActivity.java,84,Open beside on left,فتح بجانب المستند على اليسار,OpenTwo,explicit audit refinement
+MainActivity.java,84,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+MainActivity.java,85,Home,الرئيسية,House,explicit
+MainActivity.java,85,Folders,المجلدات,Folder,explicit
+MainActivity.java,85,Study,الدراسة,GraduationCap,explicit
+MainActivity.java,85,Settings,الإعدادات,Settings,explicit
+MainActivity.java,87,Good morning.,صباح الخير.,,unmapped label (may be explanatory text)
+MainActivity.java,87,Good afternoon.,مساء الخير.,,unmapped label (may be explanatory text)
+MainActivity.java,87,Good evening.,مساء الخير.,,unmapped label (may be explanatory text)
+MainActivity.java,88,WORKSPACE,مساحة العمل,,unmapped label (may be explanatory text)
+MainActivity.java,88,Home,الرئيسية,House,explicit
+MainActivity.java,88,Folders,المجلدات,Folder,explicit
+MainActivity.java,88,Study Hub,مركز الدراسة,GraduationCap,explicit
+MainActivity.java,88,Study Hub,مركز الدراسة,GraduationCap,explicit
+MainActivity.java,88,COLLECTIONS,المجموعات,,unmapped label (may be explanatory text)
+MainActivity.java,88,Favorites,المفضلة,Star,explicit
+MainActivity.java,88,Trash,المحذوفات,Trash2,explicit
+MainActivity.java,88,Settings,الإعدادات,Settings,explicit
+MainActivity.java,88,Settings,الإعدادات,Settings,explicit
+MainActivity.java,88,Local workspace • Offline,مساحة محلية • دون إنترنت,,unmapped label (may be explanatory text)
+MainActivity.java,89,Toggle sidebar,القائمة الجانبية,ToolbarVisibility,explicit audit refinement
+MainActivity.java,89,"Capture ideas, organize your work, and make progress.",دوّن أفكارك ونظّم دراستك وتقدّم.,,unmapped label (may be explanatory text)
+MainActivity.java,89,Library options,خيارات المكتبة,Ellipsis,explicit audit refinement
+MainActivity.java,90,Search notebooks,البحث,Search,explicit audit refinement
+MainActivity.java,90,Search your library,ابحث في مكتبتك,Search,explicit audit refinement
+MainActivity.java,94,Infinite Canvas,لوحة لا نهائية,Infinity,explicit
+MainActivity.java,94,Blank,فارغة,,unmapped label (may be explanatory text)
+MainActivity.java,94,Graph grid,شبكة,,unmapped label (may be explanatory text)
+MainActivity.java,94,Dot grid,نقاط,,unmapped label (may be explanatory text)
+MainActivity.java,94,New Infinite Canvas,لوحة لا نهائية جديدة,Infinity,explicit audit refinement
+MainActivity.java,94,Cancel,إلغاء,X,explicit
+MainActivity.java,94,Create,إنشاء,Plus,explicit
+MainActivity.java,94,Infinite Canvas,لوحة لا نهائية,Infinity,explicit
+MainActivity.java,94,Quick note,ملاحظة سريعة,NotebookPen,explicit
+MainActivity.java,95,New notebook,دفتر جديد,BookPlus,explicit
+MainActivity.java,95,Quick note,ملاحظة سريعة,NotebookPen,explicit
+MainActivity.java,95,Import PDF,استيراد PDF,FileDown,explicit
+MainActivity.java,95,Import image,استيراد صورة,ImageDown,explicit
+MainActivity.java,95,New folder,مجلد جديد,FolderPlus,explicit
+MainActivity.java,95,Import INKORA notebook,استيراد دفتر إنكورا,BookDown,explicit
+MainActivity.java,95,Open Split View,فتح ملفين في عرض مقسّم,OpenTwo,explicit
+MainActivity.java,95,Infinite Canvas,لوحة لا نهائية,Infinity,explicit
+MainActivity.java,95,Create,إنشاء,Plus,explicit
+MainActivity.java,95,Library options,خيارات المكتبة,Ellipsis,explicit audit refinement
+MainActivity.java,95,Sort documents,ترتيب المستندات,ArrowDownAZ,explicit
+MainActivity.java,95,Sort folders,ترتيب المجلدات,ArrowDownAZ,explicit
+MainActivity.java,95,List layout,عرض قائمة,LayoutList,explicit
+MainActivity.java,95,Grid layout,عرض شبكة,LayoutGrid,explicit
+MainActivity.java,95,Favorites,المفضلة,Star,explicit
+MainActivity.java,95,Trash,المحذوفات,Trash2,explicit
+MainActivity.java,95,Sort by,ترتيب حسب,ArrowDownAZ,explicit
+MainActivity.java,95,Modified,آخر تعديل,,unmapped label (may be explanatory text)
+MainActivity.java,95,Name,الاسم,,unmapped label (may be explanatory text)
+MainActivity.java,95,Created,الإنشاء,,unmapped label (may be explanatory text)
+MainActivity.java,95,Last opened,آخر فتح,History,explicit
+MainActivity.java,95,Size,الحجم,,unmapped label (may be explanatory text)
+MainActivity.java,95,Sort folders,ترتيب المجلدات,ArrowDownAZ,explicit
+MainActivity.java,95,Name A–Z,الاسم تصاعديًا,,unmapped label (may be explanatory text)
+MainActivity.java,95,Name Z–A,الاسم تنازليًا,,unmapped label (may be explanatory text)
+MainActivity.java,95,Item count,عدد العناصر,,unmapped label (may be explanatory text)
+MainActivity.java,97,Back to projects,العودة للمشاريع,ChevronLeft,explicit audit refinement
+MainActivity.java,97,Project options,خيارات المشروع,Ellipsis,explicit audit refinement
+MainActivity.java,97,Documents,المستندات,Files,explicit
+MainActivity.java,97,Search results,نتائج البحث,,unmapped label (may be explanatory text)
+MainActivity.java,97, items, عناصر,,unmapped label (may be explanatory text)
+MainActivity.java,97,Loading documents…,جار تحميل المستندات…,,unmapped label (may be explanatory text)
+MainActivity.java,97,Trash is empty,المحذوفات فارغة,,unmapped label (may be explanatory text)
+MainActivity.java,97,No favorites yet,لا توجد مفضلة,,unmapped label (may be explanatory text)
+MainActivity.java,97,No PDF documents,لا توجد ملفات PDF,,unmapped label (may be explanatory text)
+MainActivity.java,97,A space for your ideas,مساحة لأفكارك,,unmapped label (may be explanatory text)
+MainActivity.java,97,No documents here yet.,لا توجد مستندات هنا بعد.,,unmapped label (may be explanatory text)
+MainActivity.java,98,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+MainActivity.java,98,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+MainActivity.java,98,Board,لوحة,Infinity,explicit audit refinement
+MainActivity.java,98,Notebook,دفتر,NotebookText,explicit audit refinement
+MainActivity.java,98, pages, صفحات,,unmapped label (may be explanatory text)
+MainActivity.java,98,Favorite,مفضل,Star,explicit audit refinement
+MainActivity.java,98,Show more documents,عرض المزيد من المستندات,,unmapped label (may be explanatory text)
+MainActivity.java,107,Restore,استعادة,ArchiveRestore,explicit
+MainActivity.java,107,Delete permanently,حذف نهائياً,TrashPermanent,explicit
+MainActivity.java,110,Notebook name,اسم الدفتر,,unmapped label (may be explanatory text)
+MainActivity.java,113,Cover color,لون الغلاف,,unmapped label (may be explanatory text)
+MainActivity.java,114,Cover collection,مجموعة الأغلفة,,unmapped label (may be explanatory text)
+MainActivity.java,114,Choose from 36 covers,اختر من ٣٦ غلافًا,,unmapped label (may be explanatory text)
+MainActivity.java,114,Custom cover color,لون غلاف مخصص,,unmapped label (may be explanatory text)
+MainActivity.java,114,Cover color,لون الغلاف,,unmapped label (may be explanatory text)
+MainActivity.java,114,Show cover title,إظهار عنوان الغلاف,Eye,explicit audit refinement
+MainActivity.java,115,Paper template,قالب الورق,FileText,explicit
+MainActivity.java,115,Paper templates,قوالب الورق,,unmapped label (may be explanatory text)
+MainActivity.java,116,Follow theme,حسب المظهر,,unmapped label (may be explanatory text)
+MainActivity.java,116,Light paper,ورق فاتح,,unmapped label (may be explanatory text)
+MainActivity.java,116,Dark paper,ورق داكن,,unmapped label (may be explanatory text)
+MainActivity.java,116,AMOLED paper,ورق أسود,,unmapped label (may be explanatory text)
+MainActivity.java,116,Custom color,لون مخصص,Palette,explicit
+MainActivity.java,116,Custom color,لون مخصص,Palette,explicit
+MainActivity.java,116,Paper appearance,مظهر الورق,FileSliders,explicit
+MainActivity.java,116,Paper color,لون الورق,,unmapped label (may be explanatory text)
+MainActivity.java,117,Root folder,المجلد الرئيسي,,unmapped label (may be explanatory text)
+MainActivity.java,118,Landscape,أفقي,RectangleHorizontal,explicit
+MainActivity.java,118,Portrait,عمودي,RectangleVertical,explicit
+MainActivity.java,118,Paper size,حجم الورق,Ruler,explicit
+MainActivity.java,118,Custom dimensions,أبعاد مخصصة,,unmapped label (may be explanatory text)
+MainActivity.java,118,Width (mm),العرض (مم),,unmapped label (may be explanatory text)
+MainActivity.java,118,Height (mm),الارتفاع (مم),,unmapped label (may be explanatory text)
+MainActivity.java,118,Custom paper dimensions,أبعاد الورق المخصصة,,unmapped label (may be explanatory text)
+MainActivity.java,118,Apply,تطبيق,Check,explicit
+MainActivity.java,118,Custom,مخصص,,unmapped label (may be explanatory text)
+MainActivity.java,118,Landscape,أفقي,RectangleHorizontal,explicit
+MainActivity.java,118,Portrait,عمودي,RectangleVertical,explicit
+MainActivity.java,118,Cancel,إلغاء,X,explicit
+MainActivity.java,118,Landscape,أفقي,RectangleHorizontal,explicit
+MainActivity.java,118,Portrait,عمودي,RectangleVertical,explicit
+MainActivity.java,118,Advanced options ▾,خيارات متقدمة ▾,,unmapped label (may be explanatory text)
+MainActivity.java,118,Advanced options ▴,خيارات متقدمة ▴,,unmapped label (may be explanatory text)
+MainActivity.java,118,Advanced options ▾,خيارات متقدمة ▾,,unmapped label (may be explanatory text)
+MainActivity.java,120,New notebook,دفتر جديد,BookPlus,explicit
+MainActivity.java,120,Create,إنشاء,Plus,explicit
+MainActivity.java,120,Untitled,بلا عنوان,,unmapped label (may be explanatory text)
+MainActivity.java,120,Cancel,إلغاء,X,explicit
+MainActivity.java,125,Canvas,لوحة,,unmapped label (may be explanatory text)
+MainActivity.java,125,Unlocked,مفتوح,,unmapped label (may be explanatory text)
+MainActivity.java,125,Locked,مقفل,,unmapped label (may be explanatory text)
+MainActivity.java,125,Unlock canvas,فتح قفل اللوحة,LockKeyholeOpen,explicit
+MainActivity.java,125,Lock canvas,قفل اللوحة,Lock,explicit audit refinement
+MainActivity.java,136,Split View,عرض مقسّم,SplitTwo,explicit
+MainActivity.java,136,50 / 50,50 / 50,SplitRatio,explicit
+MainActivity.java,136,60 / 40,60 / 40,SplitRatio,explicit
+MainActivity.java,136,70 / 30,70 / 30,SplitRatio,explicit
+MainActivity.java,136,Swap panels,تبديل اللوحتين,SwapPanes,explicit
+MainActivity.java,136,Restore split,استعادة التقسيم,Minimize2,explicit
+MainActivity.java,136,Maximize active panel,تكبير اللوحة النشطة,Maximize2,explicit
+MainActivity.java,136,Close active panel,إغلاق اللوحة النشطة,PanelRightClose,explicit
+MainActivity.java,136,Horizontal / vertical split,تبديل اتجاه التقسيم,SplitStack,explicit
+MainActivity.java,136,Replace first document,استبدال المستند الأول,FileSymlink,explicit
+MainActivity.java,136,Replace second document,استبدال المستند الثاني,FileSymlink,explicit
+MainActivity.java,136,Close first document,إغلاق المستند الأول,FileX,explicit
+MainActivity.java,136,Close second document,إغلاق المستند الثاني,FileX,explicit
+MainActivity.java,138,Another page of this document,صفحة أخرى من هذا المستند,,unmapped label (may be explanatory text)
+MainActivity.java,138,Restore previous split,استعادة العرض السابق,SplitTwo,explicit audit refinement
+MainActivity.java,138,Open beside current document,فتح بجانب المستند,OpenTwo,explicit audit refinement
+MainActivity.java,139,Library,المكتبة,,unmapped label (may be explanatory text)
+MainActivity.java,139,Undo,تراجع,UndoArc,explicit
+MainActivity.java,139,Redo,إعادة,RedoArc,explicit
+MainActivity.java,139,Show or hide writing tools,إظهار أو إخفاء أدوات الكتابة,ToolbarVisibility,explicit
+MainActivity.java,139,Floating calculator,الآلة الحاسبة العائمة,Calculator,explicit
+MainActivity.java,139,Split View,عرض مقسّم,SplitTwo,explicit
+MainActivity.java,139,Lecture Replay,إعادة المحاضرة,LectureReplay,explicit
+MainActivity.java,139,Page organizer,منظم الصفحات,PageOrganizer,explicit
+MainActivity.java,139,More options,خيارات إضافية,Ellipsis,explicit
+MainActivity.java,141,Previous page,الصفحة السابقة,ChevronLeft,explicit audit refinement
+MainActivity.java,141,Page view,عرض الصفحة,,unmapped label (may be explanatory text)
+MainActivity.java,141,Lock canvas,قفل اللوحة,Lock,explicit audit refinement
+MainActivity.java,141,Toggle touch scrolling,تبديل التمرير باللمس,,unmapped label (may be explanatory text)
+MainActivity.java,141,Next page,الصفحة التالية,ChevronRight,explicit audit refinement
+MainActivity.java,142,More tools,أدوات إضافية,ToolCenter,explicit
+MainActivity.java,142,Smart shapes,الأشكال الذكية,Shapes,explicit
+MainActivity.java,142,Selection,التحديد,Lasso,explicit audit refinement
+MainActivity.java,142,Typed text,النص المكتوب,Type,explicit
+MainActivity.java,142,Insert image,إدراج صورة,ImagePlus,explicit
+MainActivity.java,142,Ink color,لون الحبر,,unmapped label (may be explanatory text)
+MainActivity.java,142,Undo,تراجع,UndoArc,explicit
+MainActivity.java,142,Redo,إعادة,RedoArc,explicit
+MainActivity.java,142,Move toolbar,تحريك الشريط,ToolbarPosition,explicit audit refinement
+MainActivity.java,142,Collapse toolbar,تصغير الشريط,ChevronsDown,explicit
+MainActivity.java,143,"Hold your pen for 600 ms, drag to a tool, then release. Find all tools in Tool Center.",ثبّت القلم لمدة 600 مللي ثانية ثم اسحب إلى الأداة وارفعه. كل الأدوات في مركز الأدوات.,,unmapped label (may be explanatory text)
+MainActivity.java,150,Pinned color ,اللون المثبت ,PinnedColors,explicit audit refinement
+MainActivity.java,150,Thickness preset ,السماكة المثبتة ,,unmapped label (may be explanatory text)
+MainActivity.java,151,Thickness,السماكة,Thickness,explicit audit refinement
+MainActivity.java,151,Thickness,السماكة,Thickness,explicit audit refinement
+MainActivity.java,151,Quick thickness,السماكة السريعة,Thickness,explicit audit refinement
+MainActivity.java,151,Save,حفظ,Save,explicit
+MainActivity.java,151,Cancel,إلغاء,X,explicit
+MainActivity.java,152,Precision eraser,ممحاة دقيقة,Eraser,explicit
+MainActivity.java,152,Stroke eraser,ممحاة الخط الكامل,EraserWhole,explicit audit refinement
+MainActivity.java,152,Highlighter eraser,ممحاة التظليل,EraserHighlighter,explicit
+MainActivity.java,152,Selective eraser,ممحاة انتقائية,ListFilter,explicit
+MainActivity.java,152,Segment eraser,مسح المقاطع,ErodeSegment,explicit
+MainActivity.java,156,Color ,لون ,,unmapped label (may be explanatory text)
+MainActivity.java,156,Thickness ,سماكة ,,unmapped label (may be explanatory text)
+MainActivity.java,156,Pinned colors,الألوان المثبتة,PinnedColors,explicit
+MainActivity.java,156,Thickness presets,السماكات المثبتة,Thickness,explicit
+MainActivity.java,156,Pinned colors,الألوان المثبتة,PinnedColors,explicit
+MainActivity.java,156,Thickness presets,السماكات المثبتة,Thickness,explicit
+MainActivity.java,156,Done,تم,Check,explicit
+MainActivity.java,159,Creative toolbar shortcut,اختصار الأدوات الإبداعية,QuickRadial,explicit audit refinement
+MainActivity.java,159,None,بلا اختصار,,unmapped label (may be explanatory text)
+MainActivity.java,159,Study Tape,شريط المذاكرة,StudyTape,explicit
+MainActivity.java,159,Smart Reference,مرجع ذكي,SmartReference,explicit
+MainActivity.java,159,Elements Studio,استوديو العناصر,ElementsStudio,explicit
+MainActivity.java,159,Zoom Writing Window,نافذة الكتابة المكبرة,ZoomWindow,explicit
+MainActivity.java,159,Smart Links,روابط ذكية,Link,explicit
+MainActivity.java,159,Ink Replay,إعادة الكتابة,InkReplay,explicit
+MainActivity.java,159,Smart Pen Gestures,إيماءات القلم الذكية,SmartGestures,explicit
+MainActivity.java,159,Lecture Replay,إعادة المحاضرة,LectureReplay,explicit
+MainActivity.java,159,Smart Math,الرياضيات الذكية,SquareRadical,explicit
+MainActivity.java,159,Convert to text,تحويل إلى نص,ScanText,explicit
+MainActivity.java,162,Toolbar,شريط الأدوات,ToolbarCompact,explicit
+MainActivity.java,162,Compact / expanded,مدمج / موسع,ToolbarCompact,explicit
+MainActivity.java,162,Top / bottom,أعلى / أسفل,ToolbarPosition,explicit
+MainActivity.java,162,Left-handed alignment,محاذاة لليد اليسرى,ToolbarAlign,explicit
+MainActivity.java,162,Hide / show toolbar,إخفاء / إظهار الشريط,ToolbarVisibility,explicit
+MainActivity.java,162,Reorder tools,ترتيب الأدوات,ToolbarOrder,explicit
+MainActivity.java,164,Pen Studio,استوديو الأقلام,PenTool,explicit
+MainActivity.java,164,Close,إغلاق,X,explicit
+MainActivity.java,170,Select ink,تحديد الحبر,Lasso,explicit audit refinement
+MainActivity.java,170,Freeform lasso,تحديد حر,Lasso,explicit
+MainActivity.java,170,Rectangle,تحديد مستطيل,SquareDashed,explicit
+MainActivity.java,170,Paste copied ink,لصق الحبر,ClipboardPaste,explicit
+MainActivity.java,170,Exit selection,إنهاء التحديد,X,explicit
+MainActivity.java,170,Draw around the strokes,ارسم حول الخطوط المطلوبة,,unmapped label (may be explanatory text)
+MainActivity.java,171,Selected strokes,الخطوط المحددة,,unmapped label (may be explanatory text)
+MainActivity.java,171,Rotate clockwise 90°,تدوير يميناً 90°,RotateCw,explicit
+MainActivity.java,171,Rotate counterclockwise 90°,تدوير يساراً 90°,RotateCcw,explicit
+MainActivity.java,171,Duplicate,تكرار,CopyPlus,explicit
+MainActivity.java,171,Delete,حذف,Trash2,explicit
+MainActivity.java,171,Apply current color,تطبيق اللون الحالي,PaintBucket,explicit
+MainActivity.java,171,Apply current width,تطبيق السماكة الحالية,Thickness,explicit
+MainActivity.java,171,Enlarge 125%,تكبير 125%,Expand,explicit
+MainActivity.java,171,Apply current opacity,تطبيق الشفافية الحالية,Blend,explicit
+MainActivity.java,171,Refine geometry,تنعيم هندسي,Spline,explicit
+MainActivity.java,171,Done,تم,Check,explicit
+MainActivity.java,171,Save as Element,حفظ كعنصر,ElementSave,explicit
+MainActivity.java,171,Smart Reference,مرجع ذكي,SmartReference,explicit
+MainActivity.java,171,Create link,إنشاء رابط,Link2,explicit
+MainActivity.java,171,Replay selected,إعادة عرض المحدد,InkReplay,explicit
+MainActivity.java,171,Smart Math,الرياضيات الذكية,SquareRadical,explicit
+MainActivity.java,171,Convert to Text,تحويل إلى نص,ScanText,explicit
+MainActivity.java,171,Geometric refinement,التنعيم الهندسي,,unmapped label (may be explanatory text)
+MainActivity.java,171,Original samples,العينات الأصلية,,unmapped label (may be explanatory text)
+MainActivity.java,171,Subtle,خفيف,,unmapped label (may be explanatory text)
+MainActivity.java,171,Balanced,متوازن,Scale,explicit
+MainActivity.java,171,Strong,قوي,,unmapped label (may be explanatory text)
+MainActivity.java,173,Choose a writing tool first,اختر أداة كتابة أولاً,,unmapped label (may be explanatory text)
+MainActivity.java,173,Touch and drag on the active document; release to sample,المس المستند النشط واسحب؛ ارفع إصبعك لالتقاط اللون,,unmapped label (may be explanatory text)
+MainActivity.java,175,Save sampled color,حفظ اللون الملتقط,Save,explicit audit refinement
+MainActivity.java,175,Nearby original ink,الحبر الأصلي القريب,,unmapped label (may be explanatory text)
+MainActivity.java,181,Draw & Hold,ارسم وثبّت,,unmapped label (may be explanatory text)
+MainActivity.java,181,Hold delay: ,مدة التثبيت: ,,unmapped label (may be explanatory text)
+MainActivity.java,181,Hold delay: ,مدة التثبيت: ,,unmapped label (may be explanatory text)
+MainActivity.java,181,Snap angles every 15°,محاذاة الزوايا كل 15°,,unmapped label (may be explanatory text)
+MainActivity.java,181,"Draw a large line or closed shape, hold without moving, then drag to adjust before lifting. Undo restores the original drawing.",ارسم خطًا أو شكلًا مغلقًا كبيرًا، وثبّت القلم دون حركة ثم اسحب لتعديل الحجم قبل رفعه. التراجع يعيد الرسم الأصلي.,,unmapped label (may be explanatory text)
+MainActivity.java,181,Smart shapes,الأشكال الذكية,Shapes,explicit
+MainActivity.java,181,Done,تم,Check,explicit
+MainActivity.java,182,Ballpoint,حبر جاف,PenBall,explicit
+MainActivity.java,182,Fineliner,قلم تقني,PenFine,explicit
+MainActivity.java,182,Highlighter,مظلل,Highlighter,explicit
+MainActivity.java,182,Eraser,ممحاة,Eraser,explicit audit refinement
+MainActivity.java,182,Fountain pen,قلم حبر سائل,PenFountain,explicit
+MainActivity.java,182,Brush pen,فرشاة,PenBrush,explicit
+MainActivity.java,182,Gel pen,قلم جل,PenGel,explicit
+MainActivity.java,182,Technical pen,قلم هندسي,PenTechnical,explicit
+MainActivity.java,182,Pencil,رصاص,PenGraphite,explicit
+MainActivity.java,182,Mechanical pencil,رصاص ميكانيكي,PenMechanical,explicit
+MainActivity.java,182,Calligraphy,خط عريض,PenCalligraphy,explicit
+MainActivity.java,182,Arabic calligraphy,خط عربي,PenArabic,explicit
+MainActivity.java,182,Marker,ماركر,PenMarker,explicit
+MainActivity.java,182,Felt tip,قلم لباد,PenFelt,explicit
+MainActivity.java,182,Neon,قلم نيون,PenNeon,explicit
+MainActivity.java,182,Dashed,خط متقطع,PenDashed,explicit
+MainActivity.java,182,Dotted,خط منقط,PenDotted,explicit
+MainActivity.java,182,Laser pointer,مؤشر ليزر,PenLaser,explicit
+MainActivity.java,182,Watercolor,ألوان مائية,Droplets,explicit
+MainActivity.java,182,Charcoal,فحم,PenCharcoal,explicit
+MainActivity.java,182,Chalk,طباشير,PenChalk,explicit
+MainActivity.java,190,Touch scroll mode,وضع التمرير باللمس,InputMode,explicit audit refinement
+MainActivity.java,190,Normal input mode,وضع الإدخال المعتاد,InputMode,explicit audit refinement
+MainActivity.java,192,Fit to width,ملاءمة العرض,FitWidth,explicit
+MainActivity.java,192,Fit to page,ملاءمة الصفحة,FitPage,explicit
+MainActivity.java,192,Actual size (100%),الحجم الفعلي,ActualSize,explicit
+MainActivity.java,192,Keep custom zoom,الاحتفاظ بالتكبير,SearchCheck,explicit
+MainActivity.java,192,Continuous vertical,تمرير عمودي مستمر,PageScroll,explicit
+MainActivity.java,192,Continuous horizontal,تمرير أفقي مستمر,PageScrollH,explicit
+MainActivity.java,192,Single page,صفحة واحدة,File,explicit
+MainActivity.java,192,Touch: write with finger,اللمس: الكتابة بالإصبع,Hand,explicit
+MainActivity.java,192,Touch: scroll pages,اللمس: تمرير الصفحات,PageScroll,explicit
+MainActivity.java,192,Toggle active panel,تبديل عرض اللوحة,Maximize2,explicit
+MainActivity.java,192,Two-page view,عرض صفحتين,BookOpen,explicit
+MainActivity.java,192,Full screen,ملء الشاشة,Maximize,explicit
+MainActivity.java,192,Zoom Writing Window,نافذة الكتابة المكبرة,ZoomWindow,explicit
+MainActivity.java,192,Page view,عرض الصفحة,,unmapped label (may be explanatory text)
+MainActivity.java,195,Export canvas,تصدير اللوحة,FileUp,explicit audit refinement
+MainActivity.java,195,Selected or visible region PDF,PDF للمنطقة المحددة أو الظاهرة,FileUp,explicit audit refinement
+MainActivity.java,195,Selected or visible region PNG,PNG للمنطقة المحددة أو الظاهرة,ImageUp,explicit audit refinement
+MainActivity.java,195,All content PDF,PDF لكل المحتوى,FileUp,explicit audit refinement
+MainActivity.java,195,All content PNG,PNG لكل المحتوى,ImageUp,explicit audit refinement
+MainActivity.java,195,Editable INKORA archive,أرشيف إنكورا قابل للتحرير,,unmapped label (may be explanatory text)
+MainActivity.java,195,PDF · original appearance,PDF · المظهر الأصلي,,unmapped label (may be explanatory text)
+MainActivity.java,195,Editable INKORA archive,إنكورا قابل للتحرير,,unmapped label (may be explanatory text)
+MainActivity.java,195,PDF · current appearance,PDF · المظهر الحالي,,unmapped label (may be explanatory text)
+MainActivity.java,195,Current page PDF,PDF للصفحة الحالية,FileUp,explicit audit refinement
+MainActivity.java,195,Original source PDF (without annotations),ملف PDF الأصلي دون التعليقات,,unmapped label (may be explanatory text)
+MainActivity.java,195,Export document,تصدير المستند,FileUp,explicit audit refinement
+MainActivity.java,196,Canvas navigation,تنقل اللوحة,,unmapped label (may be explanatory text)
+MainActivity.java,196,Fit all content,ملاءمة المحتوى,Scan,explicit
+MainActivity.java,196,Home position,الموقع الأصلي,LocateFixed,explicit
+MainActivity.java,196,Minimap,الخريطة المصغرة,Map,explicit
+MainActivity.java,196,Page navigator,منظم الصفحات,PageNavigation,explicit audit refinement
+MainActivity.java,196,+ Page,+ صفحة,,unmapped label (may be explanatory text)
+MainActivity.java,196,Manage,إدارة,,unmapped label (may be explanatory text)
+MainActivity.java,196,Page ,صفحة ,,unmapped label (may be explanatory text)
+MainActivity.java,197,Expand one pane to reorganize pages,وسّع لوحة واحدة لتنظيم الصفحات,,unmapped label (may be explanatory text)
+MainActivity.java,197,Current page,الصفحة الحالية,,unmapped label (may be explanatory text)
+MainActivity.java,197,Duplicate page,نسخ الصفحة,Files,explicit
+MainActivity.java,197,Move earlier,نقل للأعلى,ArrowUp,explicit
+MainActivity.java,197,Move later,نقل للأسفل,ArrowDown,explicit
+MainActivity.java,197,Delete page,حذف الصفحة,FileX,explicit
+MainActivity.java,197,Delete page?,حذف الصفحة؟,,unmapped label (may be explanatory text)
+MainActivity.java,197,This permanently removes the selected page from this notebook.,سيؤدي هذا إلى حذف الصفحة المحددة من الدفتر نهائيًا.,,unmapped label (may be explanatory text)
+MainActivity.java,197,Delete,حذف,Trash2,explicit
+MainActivity.java,197,Cancel,إلغاء,X,explicit
+MainActivity.java,199,+ Add text box,+ إضافة مربع نص,TextCursorInput,explicit
+MainActivity.java,199,Text objects,عناصر النص,,unmapped label (may be explanatory text)
+MainActivity.java,199,Text box,مربع النص,Type,explicit audit refinement
+MainActivity.java,199,Edit text and style,تعديل النص والمظهر,Type,explicit
+MainActivity.java,199,Duplicate,نسخ,CopyPlus,explicit
+MainActivity.java,199,Delete,حذف,Trash2,explicit
+MainActivity.java,200,Type text here,اكتب النص هنا,,unmapped label (may be explanatory text)
+MainActivity.java,200,X position,الموضع الأفقي,,unmapped label (may be explanatory text)
+MainActivity.java,200,Y position,الموضع الرأسي,,unmapped label (may be explanatory text)
+MainActivity.java,200,Box width,عرض المربع,,unmapped label (may be explanatory text)
+MainActivity.java,200,Font size,حجم الخط,,unmapped label (may be explanatory text)
+MainActivity.java,200,Bold,عريض,,unmapped label (may be explanatory text)
+MainActivity.java,200,Italic,مائل,,unmapped label (may be explanatory text)
+MainActivity.java,200,Underline,تحته خط,,unmapped label (may be explanatory text)
+MainActivity.java,200,Right-to-left,من اليمين لليسار,Languages,explicit audit refinement
+MainActivity.java,200,Use current pen color,استخدام لون القلم الحالي,,unmapped label (may be explanatory text)
+MainActivity.java,200,Text editor,محرر النص,Type,explicit audit refinement
+MainActivity.java,200,Save,حفظ,Save,explicit
+MainActivity.java,200,Cancel,إلغاء,X,explicit
+MainActivity.java,201,Paper appearance,مظهر الورق,FileSliders,explicit
+MainActivity.java,201,Zoom in,تكبير,ZoomIn,explicit
+MainActivity.java,201,Zoom out,تصغير,ZoomOut,explicit
+MainActivity.java,201,100% zoom,تكبير 100%,ActualSize,explicit
+MainActivity.java,201,Fit to width,ملاءمة العرض,FitWidth,explicit
+MainActivity.java,201,Rotate canvas,تدوير اللوحة,RotateCanvas,explicit
+MainActivity.java,201,Input mode,وضع الإدخال,InputMode,explicit
+MainActivity.java,201,Appearance settings,إعدادات المظهر,Paintbrush,explicit
+MainActivity.java,201,Stylus diagnostics,تشخيص القلم,Activity,explicit
+MainActivity.java,201,Switch theme,تغيير المظهر,SunMoon,explicit
+MainActivity.java,201,Page scrolling mode,طريقة تمرير الصفحات,PageScroll,explicit
+MainActivity.java,201,Toolbar settings,إعدادات شريط الأدوات,SlidersHorizontal,explicit
+MainActivity.java,201,Typed text,النص المكتوب,Type,explicit
+MainActivity.java,201,Quick color scope,نطاق الألوان المثبتة,PinnedColorScope,explicit
+MainActivity.java,201,Create flashcard from page,إنشاء بطاقة من الصفحة,FlashcardAdd,explicit
+MainActivity.java,201,Floating calculator,الآلة الحاسبة العائمة,Calculator,explicit
+MainActivity.java,201,Split View,عرض مقسّم,SplitTwo,explicit
+MainActivity.java,201,Export PDF,تصدير PDF,FileUp,explicit
+MainActivity.java,201,Full screen,ملء الشاشة,Maximize,explicit
+MainActivity.java,201,All tabs,كل التبويبات,TabStack,explicit
+MainActivity.java,201,Page organizer,منظم الصفحات,PageOrganizer,explicit
+MainActivity.java,201,Ink Replay,إعادة عرض الكتابة,InkReplay,explicit
+MainActivity.java,201,Study Tape review,مراجعة شريط المذاكرة,TapeReview,explicit
+MainActivity.java,201,Lecture Replay,إعادة المحاضرة,LectureReplay,explicit
+MainActivity.java,201,Handwriting search,بحث الكتابة اليدوية,HandwritingSearch,explicit
+MainActivity.java,201,Smart Pen Gestures,إيماءات القلم الذكية,SmartGestures,explicit
+MainActivity.java,201,Document options,خيارات المستند,Ellipsis,explicit audit refinement
+MainActivity.java,201,Theme,المظهر,,unmapped label (may be explanatory text)
+MainActivity.java,201,System,النظام,Monitor,explicit
+MainActivity.java,201,Light,فاتح,Sun,explicit
+MainActivity.java,201,Dark,داكن,Moon,explicit
+MainActivity.java,201,Quick colors,الألوان المثبتة,PinnedColors,explicit audit refinement
+MainActivity.java,201,Global,لكل الدفاتر,,unmapped label (may be explanatory text)
+MainActivity.java,201,This notebook,لهذا الدفتر,,unmapped label (may be explanatory text)
+MainActivity.java,202,Red: raw · Blue: corrected · Green cells: sampled · Red cells: correction candidates. Test every cell; Back restores controls.,الأحمر: خام · الأزرق: مصحح · الأخضر: تم اختباره · الأحمر: تصحيح محتمل. اختبر جميع الخلايا؛ زر العودة يعيد الأدوات.,,unmapped label (may be explanatory text)
+MainActivity.java,202,Full screen,ملء الشاشة,Maximize,explicit
+MainActivity.java,202,Reset,إعادة ضبط,ListRestart,explicit
+MainActivity.java,202,Copy report,نسخ التقرير,Copy,explicit audit refinement
+MainActivity.java,202,Done,تم,Check,explicit
+MainActivity.java,202,Report copied,تم نسخ التقرير,,unmapped label (may be explanatory text)
+MainActivity.java,202,Compare with correction enabled,المقارنة مع التصحيح مفعلاً,,unmapped label (may be explanatory text)
+MainActivity.java,203,Blank,فارغ,,unmapped label (may be explanatory text)
+MainActivity.java,203,Ruled,مسطر,,unmapped label (may be explanatory text)
+MainActivity.java,203,Grid,شبكة,LayoutGrid,explicit
+MainActivity.java,203,Dotted,منقط,PenDotted,explicit
+MainActivity.java,203,Mathematics,رياضيات,,unmapped label (may be explanatory text)
+MainActivity.java,203,Engineering,هندسة,,unmapped label (may be explanatory text)
+MainActivity.java,203,Graph,بياني,ChartSpline,explicit
+MainActivity.java,203,Practice,تدريب,,unmapped label (may be explanatory text)
+MainActivity.java,203,Planner,مخطط,,unmapped label (may be explanatory text)
+MainActivity.java,203,Lecture notes,ملاحظات محاضرة,,unmapped label (may be explanatory text)
+MainActivity.java,203,Arabic handwriting,خط عربي,ScanText,explicit audit refinement
+MainActivity.java,203,Daily planner,مخطط يومي,,unmapped label (may be explanatory text)
+MainActivity.java,203,Weekly planner,مخطط أسبوعي,,unmapped label (may be explanatory text)
+MainActivity.java,203,Monthly planner,مخطط شهري,,unmapped label (may be explanatory text)
+MainActivity.java,203,Habit tracker,متابعة العادات,,unmapped label (may be explanatory text)
+MainActivity.java,203,Study planner,خطة الدراسة,,unmapped label (may be explanatory text)
+MainActivity.java,203,Exam revision,مراجعة الاختبار,,unmapped label (may be explanatory text)
+MainActivity.java,203,Finance,الماليات,,unmapped label (may be explanatory text)
+MainActivity.java,203,Network lab,مختبر الشبكات,,unmapped label (may be explanatory text)
+MainActivity.java,203,Chemistry,الكيمياء,,unmapped label (may be explanatory text)
+MainActivity.java,203,Meeting notes,ملاحظات اجتماع,,unmapped label (may be explanatory text)
+MainActivity.java,204,Stylus only,القلم فقط,StylusOnly,explicit
+MainActivity.java,204,Finger drawing,الرسم بالإصبع,InputMode,explicit audit refinement
+MainActivity.java,204,Stylus & touch,القلم واللمس,InputMode,explicit audit refinement
+MainActivity.java,204,Input mode,وضع الإدخال,InputMode,explicit
+MainActivity.java,205,PDF appearance,مظهر PDF,FileSliders,explicit audit refinement
+MainActivity.java,205,Original,أصلي,,unmapped label (may be explanatory text)
+MainActivity.java,205,Light,فاتح,Sun,explicit
+MainActivity.java,205,Dark,داكن,Moon,explicit
+MainActivity.java,205,Sepia,بني,,unmapped label (may be explanatory text)
+MainActivity.java,205,Grayscale,رمادي,,unmapped label (may be explanatory text)
+MainActivity.java,205,Contrast assistance (optional),مساعدة التباين (اختيارية),,unmapped label (may be explanatory text)
+MainActivity.java,205,Contrast assistance,مساعدة التباين,Contrast,explicit
+MainActivity.java,205,Exact stored colors,ألوان دقيقة,,unmapped label (may be explanatory text)
+MainActivity.java,205,Adapt display contrast,تكييف التباين,,unmapped label (may be explanatory text)
+MainActivity.java,206,Paper appearance,مظهر الورق,FileSliders,explicit
+MainActivity.java,206,Notebook appearance,مظهر الدفتر,FileSliders,explicit audit refinement
+MainActivity.java,206,Current page override,مظهر الصفحة الحالية,,unmapped label (may be explanatory text)
+MainActivity.java,206,Paper template,قالب الورق,FileText,explicit
+MainActivity.java,206,Contrast assistance (optional),مساعدة التباين (اختيارية),,unmapped label (may be explanatory text)
+MainActivity.java,206,Custom paper color,لون ورق مخصص,,unmapped label (may be explanatory text)
+MainActivity.java,206,Paper colors,ألوان الورق,,unmapped label (may be explanatory text)
+MainActivity.java,206,Paper tone,لون الورق,FileSliders,explicit audit refinement
+MainActivity.java,206,Follow application,حسب التطبيق,,unmapped label (may be explanatory text)
+MainActivity.java,206,Original paper,الورق الأصلي,,unmapped label (may be explanatory text)
+MainActivity.java,206,Light,فاتح,Sun,explicit
+MainActivity.java,206,Dark,داكن,Moon,explicit
+MainActivity.java,206,Custom,مخصص,,unmapped label (may be explanatory text)
+MainActivity.java,206,Paper template,قالب الورق,FileText,explicit
+MainActivity.java,206,Contrast assistance,مساعدة التباين,Contrast,explicit
+MainActivity.java,206,Exact stored colors,ألوان دقيقة,,unmapped label (may be explanatory text)
+MainActivity.java,206,Adapt display contrast,تكييف التباين,,unmapped label (may be explanatory text)
+MainActivity.java,206,Paper colors,ألوان الورق,,unmapped label (may be explanatory text)
+MainActivity.java,206,White,أبيض,,unmapped label (may be explanatory text)
+MainActivity.java,206,Ivory,عاجي,,unmapped label (may be explanatory text)
+MainActivity.java,206,Cream,كريمي,,unmapped label (may be explanatory text)
+MainActivity.java,206,Gray,رمادي,,unmapped label (may be explanatory text)
+MainActivity.java,206,Graphite,جرافيت,,unmapped label (may be explanatory text)
+MainActivity.java,206,Black,أسود,,unmapped label (may be explanatory text)
+MainActivity.java,208,Cancel,إلغاء,X,explicit
+MainActivity.java,210,Folder name,اسم المجلد,,unmapped label (may be explanatory text)
+MainActivity.java,210,New folder,مجلد جديد,FolderPlus,explicit
+MainActivity.java,210,Create,إنشاء,Plus,explicit
+MainActivity.java,210,Invalid folder name,اسم المجلد غير صالح,,unmapped label (may be explanatory text)
+MainActivity.java,210,Folder already exists,المجلد موجود بالفعل,,unmapped label (may be explanatory text)
+MainActivity.java,210,Cancel,إلغاء,X,explicit
+MainActivity.java,211,Folder options,خيارات المجلد,Ellipsis,explicit audit refinement
+MainActivity.java,212,Options,خيارات,Ellipsis,explicit audit refinement
+MainActivity.java,212,Create project,إنشاء مشروع,,unmapped label (may be explanatory text)
+MainActivity.java,213,Folder name,اسم المجلد,,unmapped label (may be explanatory text)
+MainActivity.java,213,Description / subject,الوصف / المادة,,unmapped label (may be explanatory text)
+MainActivity.java,213,Folder details,تفاصيل المجلد,FolderCog,explicit audit refinement
+MainActivity.java,213,Save,حفظ,Save,explicit
+MainActivity.java,213,Cancel,إلغاء,X,explicit
+MainActivity.java,214,Restore folder,استعادة المجلد,ArchiveRestore,explicit audit refinement
+MainActivity.java,214,Delete permanently,حذف نهائياً,TrashPermanent,explicit
+MainActivity.java,214,Edit details,تعديل التفاصيل,FilePenLine,explicit audit refinement
+MainActivity.java,214,Toggle favorite,تبديل المفضلة,Star,explicit audit refinement
+MainActivity.java,214,Folder color,لون المجلد,Palette,explicit
+MainActivity.java,214,Move folder to trash,نقل المجلد للمحذوفات,Trash2,explicit audit refinement
+MainActivity.java,214,Folder color,لون المجلد,Palette,explicit
+MainActivity.java,214,Move project to trash?,نقل المشروع للمحذوفات؟,,unmapped label (may be explanatory text)
+MainActivity.java,214,All contents will be hidden until the project is restored. Nothing is permanently deleted.,سيتم إخفاء المحتويات حتى استعادة المشروع. لن تُحذف نهائياً.,,unmapped label (may be explanatory text)
+MainActivity.java,214,Move,نقل,,unmapped label (may be explanatory text)
+MainActivity.java,214,Cancel,إلغاء,X,explicit
+MainActivity.java,215,Copy,نسخة,Copy,explicit
+MainActivity.java,220,Favorite pen,قلم مفضل,Star,explicit audit refinement
+MainActivity.java,221,Change instrument,تغيير أداة الكتابة,PenTool,explicit audit refinement
+MainActivity.java,223,Thickness  ·  1–40,السماكة  ·  1–40,,unmapped label (may be explanatory text)
+MainActivity.java,224,Pressure-sensitive radius,حجم حساس للضغط,,unmapped label (may be explanatory text)
+MainActivity.java,224,Opacity %,الشفافية %,,unmapped label (may be explanatory text)
+MainActivity.java,224,Stroke smoothing %,تنعيم الخط %,,unmapped label (may be explanatory text)
+MainActivity.java,224,Pressure response,استجابة الضغط,,unmapped label (may be explanatory text)
+MainActivity.java,224,Pressure-sensitive width,سماكة متغيرة بالضغط,,unmapped label (may be explanatory text)
+MainActivity.java,224,Square nib,رأس مستطيل,,unmapped label (may be explanatory text)
+MainActivity.java,224,Behind handwriting,خلف الكتابة,,unmapped label (may be explanatory text)
+MainActivity.java,224,Tilt shading (supported stylus),تظليل بالإمالة (قلم مدعوم),,unmapped label (may be explanatory text)
+MainActivity.java,224,Nib angle,زاوية الرأس,,unmapped label (may be explanatory text)
+MainActivity.java,224,Draw & Hold,ارسم وثبّت,,unmapped label (may be explanatory text)
+MainActivity.java,225,Custom color,لون مخصص,Palette,explicit
+MainActivity.java,226,Show favorite pens,عرض الأقلام المفضلة,Eye,explicit audit refinement
+MainActivity.java,226,Pen presets,إعدادات الأقلام المحفوظة,ToolPresets,explicit
+MainActivity.java,226,Done,تم,Check,explicit
+MainActivity.java,227,+ Save current pen,+ حفظ القلم الحالي,,unmapped label (may be explanatory text)
+MainActivity.java,227,Pen presets,إعدادات الأقلام المحفوظة,ToolPresets,explicit
+MainActivity.java,227,Apply,تطبيق,Check,explicit
+MainActivity.java,227,Rename,إعادة تسمية,FilePenLine,explicit
+MainActivity.java,227,Duplicate,نسخ,CopyPlus,explicit
+MainActivity.java,227,Move up,نقل للأعلى,ArrowUp,explicit audit refinement
+MainActivity.java,227,Move down,نقل للأسفل,ArrowDown,explicit audit refinement
+MainActivity.java,227,Delete,حذف,Trash2,explicit
+MainActivity.java,227,Copy,نسخة,Copy,explicit
+MainActivity.java,229,Preset name,اسم الإعداد,,unmapped label (may be explanatory text)
+MainActivity.java,229,Name preset,اسم الإعداد,,unmapped label (may be explanatory text)
+MainActivity.java,229,Save,حفظ,Save,explicit
+MainActivity.java,229,Cancel,إلغاء,X,explicit
+MainActivity.java,233,Zoom,التكبير,ZoomIn,explicit
+MainActivity.java,233,Horizontal movement,الحركة الأفقية,MoveHorizontal,explicit
+MainActivity.java,233,Vertical movement,الحركة الرأسية,MoveVertical,explicit
+MainActivity.java,233,Rotation,التدوير,RotateCanvas,explicit
+MainActivity.java,233,Page navigation,التنقل بين الصفحات,PageNavigation,explicit
+MainActivity.java,233,Canvas lock,قفل اللوحة,LockKeyhole,explicit
+MainActivity.java,233,Apply,تطبيق,Check,explicit
+MainActivity.java,233,Cancel,إلغاء,X,explicit
+MainActivity.java,234,Graphite,رمادي,,unmapped label (may be explanatory text)
+MainActivity.java,234,White,أبيض,,unmapped label (may be explanatory text)
+MainActivity.java,234,Blue,أزرق,,unmapped label (may be explanatory text)
+MainActivity.java,234,Red,أحمر,,unmapped label (may be explanatory text)
+MainActivity.java,234,Green,أخضر,,unmapped label (may be explanatory text)
+MainActivity.java,234,Purple,بنفسجي,,unmapped label (may be explanatory text)
+MainActivity.java,234,Custom HEX,لون HEX مخصص,,unmapped label (may be explanatory text)
+MainActivity.java,234,Ink color,لون الحبر,,unmapped label (may be explanatory text)
+MainActivity.java,236,Custom color,لون مخصص,Palette,explicit
+MainActivity.java,236,Apply,تطبيق,Check,explicit
+MainActivity.java,236,Cancel,إلغاء,X,explicit
+MainActivity.java,241,Stroke size,سُمك الخط,,unmapped label (may be explanatory text)
+MainActivity.java,241,Apply,تطبيق,Check,explicit
+MainActivity.java,245,Restore workspace,استعادة مساحة العمل,ArchiveRestore,explicit audit refinement
+MainActivity.java,245,Import missing notebooks and projects and restore backed-up preferences. Existing notebooks will not be replaced.,استيراد الدفاتر والمشاريع غير الموجودة واستعادة التفضيلات المحفوظة. لن تُستبدل الدفاتر الموجودة.,,unmapped label (may be explanatory text)
+MainActivity.java,245,Continue,متابعة,Play,explicit audit refinement
+MainActivity.java,245,Cancel,إلغاء,X,explicit
+MainActivity.java,246,Working with backup…,جار العمل على النسخة الاحتياطية…,,unmapped label (may be explanatory text)
+MainActivity.java,246,Restored notebooks: ,الدفاتر المستعادة: ,,unmapped label (may be explanatory text)
+MainActivity.java,246,Workspace backup saved,تم حفظ النسخة الاحتياطية,,unmapped label (may be explanatory text)
+MainActivity.java,247,Exporting canvas…,جار تصدير اللوحة…,,unmapped label (may be explanatory text)
+MainActivity.java,247,Importing PDF…,جار استيراد PDF…,,unmapped label (may be explanatory text)
+MainActivity.java,247,Importing document…,جار استيراد المستند…,,unmapped label (may be explanatory text)
+MainActivity.java,251,Imported PDF,ملف PDF مستورد,,unmapped label (may be explanatory text)
+MainActivity.java,253,Exported,تم التصدير,,unmapped label (may be explanatory text)
+MainActivity.java,254,Exporting document…,جار تصدير المستند…,,unmapped label (may be explanatory text)
+MainActivity.java,260,Exit full screen,إنهاء ملء الشاشة,Minimize2,explicit audit refinement
+MainActivity.java,261,Document,مستند,,unmapped label (may be explanatory text)
+MainActivity.java,261,Open tabs,التبويبات المفتوحة,TabStack,explicit audit refinement
+MainActivity.java,78,tabClose,,X,direct icon
+MainActivity.java,78,plus,,Plus,direct icon
+MainActivity.java,78,list,,LayoutList,direct icon
+MainActivity.java,88,study,,GraduationCap,direct icon
+MainActivity.java,88,settings,,Settings,direct icon
+MainActivity.java,89,list,,LayoutList,direct icon
+MainActivity.java,89,more,,Ellipsis,direct icon
+MainActivity.java,90,search,,Search,direct icon
+MainActivity.java,97,book,,NotebookText,direct icon
+MainActivity.java,98,more,,Ellipsis,direct icon
+MainActivity.java,98,more,,Ellipsis,direct icon
+MainActivity.java,139,undo,,UndoArc,direct icon
+MainActivity.java,139,redo,,RedoArc,direct icon
+MainActivity.java,139,tools,,ToolCenter,direct icon
+MainActivity.java,139,calculator,,Calculator,direct icon
+MainActivity.java,139,split,,SplitTwo,direct icon
+MainActivity.java,139,mic,,Mic,direct icon
+MainActivity.java,139,grid,,LayoutGrid,direct icon
+MainActivity.java,139,more,,Ellipsis,direct icon
+MainActivity.java,141,fit,,FitPage,direct icon
+MainActivity.java,141,unlock,,LockOpen,direct icon
+MainActivity.java,141,list,,LayoutList,direct icon
+MainActivity.java,142,more,,Ellipsis,direct icon
+MainActivity.java,142,shape,,Shapes,direct icon
+MainActivity.java,142,lasso,,Lasso,direct icon
+MainActivity.java,142,text,,Type,direct icon
+MainActivity.java,142,image,,ImagePlus,direct icon
+MainActivity.java,142,palette,,Palette,direct icon
+MainActivity.java,142,undo,,UndoArc,direct icon
+MainActivity.java,142,redo,,RedoArc,direct icon
+MainActivity.java,142,grip,,GripVertical,direct icon
+MainActivity.java,142,collapse,,ChevronsDown,direct icon
+MainActivity.java,211,folder,,Folder,direct icon
+MainActivity.java,211,more,,Ellipsis,direct icon
+MainActivity.java,212,folder,,Folder,direct icon
+MainActivity.java,212,more,,Ellipsis,direct icon
+MathStudio.java,4,Degrees (off = radians),درجات (إيقاف = راديان),,unmapped label (may be explanatory text)
+MathStudio.java,4,Calculate,احسب,Calculator,explicit audit refinement
+MathStudio.java,4,Invalid expression,تعبير غير صالح,,unmapped label (may be explanatory text)
+MathStudio.java,4,Copy result,نسخ الناتج,Copy,explicit audit refinement
+MathStudio.java,4,Math Studio,استوديو الرياضيات,SquareRadical,explicit audit refinement
+MathStudio.java,4,Done,تم,Check,explicit
+MidnightShell.java,11,Home,الرئيسية,House,explicit
+MidnightShell.java,11,Folders,المجلدات,Folder,explicit
+MidnightShell.java,11,Study Hub,مركز الدراسة,GraduationCap,explicit
+MidnightShell.java,11,Favorites,المفضلة,Star,explicit
+MidnightShell.java,11,Trash,المحذوفات,Trash2,explicit
+MidnightShell.java,11,Settings,الإعدادات,Settings,explicit
+PaletteFiles.java,14,Share palette,مشاركة اللوحة,Share2,explicit audit refinement
+PaletteFiles.java,15,Representative colors,عدد الألوان المستخرجة,,unmapped label (may be explanatory text)
+PaletteFiles.java,16,Image palette,لوحة الصورة,,unmapped label (may be explanatory text)
+PaletteFiles.java,16,Only this document,هذا المستند فقط,,unmapped label (may be explanatory text)
+PaletteFiles.java,16,Pin first three colors,تثبيت أول ثلاثة ألوان,Pin,explicit audit refinement
+PaletteFiles.java,16,Extracted palette,اللوحة المستخرجة,,unmapped label (may be explanatory text)
+PaletteFiles.java,16,Save palette,حفظ اللوحة,Save,explicit
+PaletteFiles.java,16,Cancel,إلغاء,X,explicit
+PaletteFiles.java,17,Palettes imported: ,تم استيراد اللوحات: ,,unmapped label (may be explanatory text)
+PaletteFiles.java,18,Palettes exported,تم تصدير اللوحات,,unmapped label (may be explanatory text)
+PenQuickPanel.java,13,Pen Studio,استوديو الأقلام,PenTool,explicit
+PenQuickPanel.java,14,Toggle favorite,تبديل المفضلة,Star,explicit audit refinement
+PenQuickPanel.java,15,Stroke thickness,سماكة الخط,Thickness,explicit audit refinement
+PenQuickPanel.java,16,Thickness ,السماكة ,,unmapped label (may be explanatory text)
+PenQuickPanel.java,16,Width,السماكة,,unmapped label (may be explanatory text)
+PenQuickPanel.java,17,Opacity,الشفافية,Blend,explicit
+PenQuickPanel.java,18,Ink opacity,شفافية الحبر,,unmapped label (may be explanatory text)
+PenQuickPanel.java,19,Pinned color ,اللون المثبت ,PinnedColors,explicit audit refinement
+PenQuickPanel.java,19,Custom color,لون مخصص,Palette,explicit
+PenQuickPanel.java,20,Presets,الإعدادات المحفوظة,,unmapped label (may be explanatory text)
+PenQuickPanel.java,20,Advanced,متقدم,,unmapped label (may be explanatory text)
+PenQuickPanel.java,20,Reset pen settings,إعادة ضبط القلم,RefreshCw,explicit audit refinement
+PenQuickPanel.java,20,Reset this pen?,إعادة ضبط هذا القلم؟,,unmapped label (may be explanatory text)
+PenQuickPanel.java,20,Cancel,إلغاء,X,explicit
+PenQuickPanel.java,20,Reset,إعادة ضبط,ListRestart,explicit
+PenQuickPanel.java,19,palette,,Palette,direct icon
+RadialQuickActions.java,27,"Hold without moving, drag, release. Lift at the center to cancel.",ثبّت القلم دون حركة ثم اسحب وارفعه. ارفع في الوسط للإلغاء.,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Activation duration,مدة التفعيل,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Activation duration,مدة التفعيل,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Menu size,حجم القائمة,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Menu size,حجم القائمة,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Number of shortcuts,عدد الاختصارات,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Number of shortcuts,عدد الاختصارات,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Customize shortcuts,تخصيص الاختصارات,QuickRadial,explicit audit refinement
+RadialQuickActions.java,27,Radial motion,حركة القائمة,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Radial motion,حركة القائمة,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Off,إيقاف,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Subtle,خفيفة,,unmapped label (may be explanatory text)
+RadialQuickActions.java,27,Pen Quick Actions,إجراءات القلم السريعة,QuickRadial,explicit
+RadialQuickActions.java,27,Done,تم,Check,explicit
+RadialQuickActions.java,28,Choose shortcut slot,اختر موضع الاختصار,,unmapped label (may be explanatory text)
+RadialQuickActions.java,28,Choose action,اختر الإجراء,,unmapped label (may be explanatory text)
+SelectionBar.java,25,CUT,قص,Scissors,explicit
+SelectionBar.java,26,COPY,نسخ,Copy,explicit
+SelectionBar.java,27,PASTE,لصق,ClipboardPaste,explicit
+SelectionBar.java,28,Selection options,خيارات التحديد,Ellipsis,explicit audit refinement
+SelectionBar.java,66,Cut,تم القص,Scissors,explicit
+SelectionBar.java,66,Copied,تم النسخ,,unmapped label (may be explanatory text)
+SelectionBar.java,76,Nothing copied,لا يوجد حبر منسوخ,,unmapped label (may be explanatory text)
+SelectionBar.java,28,more,,Ellipsis,direct icon
+SettingsScreen.java,12,Appearance,المظهر,Paintbrush,explicit
+SettingsScreen.java,12,Writing,الكتابة,PenLine,explicit
+SettingsScreen.java,12,Stylus,القلم الإلكتروني,PenTool,explicit
+SettingsScreen.java,12,Toolbar,شريط الأدوات,ToolbarCompact,explicit
+SettingsScreen.java,12,Documents,المستندات,Files,explicit
+SettingsScreen.java,12,Study,الدراسة,GraduationCap,explicit
+SettingsScreen.java,12,Data & backup,البيانات والنسخ,DatabaseBackup,explicit
+SettingsScreen.java,12,Accessibility,إمكانية الوصول,Accessibility,explicit
+SettingsScreen.java,12,Eraser,الممحاة,Eraser,explicit audit refinement
+SettingsScreen.java,12,About,حول التطبيق,Info,explicit
+SettingsScreen.java,12,Back,رجوع,ChevronLeft,explicit
+SettingsScreen.java,12,Settings,الإعدادات,Settings,explicit
+SettingsScreen.java,12,Personalize your workspace,خصّص مساحة عملك,,unmapped label (may be explanatory text)
+SettingsScreen.java,12,Choose category,اختيار القسم,,unmapped label (may be explanatory text)
+SettingsScreen.java,12,Settings,الإعدادات,Settings,explicit
+SettingsScreen.java,17,Choose category,اختيار القسم,,unmapped label (may be explanatory text)
+SettingsScreen.java,17,Settings,الإعدادات,Settings,explicit
+SettingsScreen.java,18,System,النظام,Monitor,explicit
+SettingsScreen.java,18,Light,فاتح,Sun,explicit
+SettingsScreen.java,18,Dark,داكن,Moon,explicit
+SettingsScreen.java,18,Accent color,لون التمييز,,unmapped label (may be explanatory text)
+SettingsScreen.java,19,Draw & Hold,ارسم وثبّت,,unmapped label (may be explanatory text)
+SettingsScreen.java,19,Angle snapping,محاذاة الزوايا,,unmapped label (may be explanatory text)
+SettingsScreen.java,19,Hold delay: ,مدة التثبيت: ,,unmapped label (may be explanatory text)
+SettingsScreen.java,19,Hold delay: ,مدة التثبيت: ,,unmapped label (may be explanatory text)
+SettingsScreen.java,20,Pen Quick Actions,إجراءات القلم السريعة,QuickRadial,explicit
+SettingsScreen.java,20,Off,إيقاف,,unmapped label (may be explanatory text)
+SettingsScreen.java,20,Input mode,وضع الإدخال,InputMode,explicit
+SettingsScreen.java,20,Stylus only,القلم فقط,StylusOnly,explicit
+SettingsScreen.java,20,Touch enabled,اللمس مفعّل,,unmapped label (may be explanatory text)
+SettingsScreen.java,20,Ink jitter protection,تقليل تعرجات الخط,,unmapped label (may be explanatory text)
+SettingsScreen.java,20,Finger hold eyedropper,التقاط اللون بالضغط المطوّل,Pipette,explicit audit refinement
+SettingsScreen.java,20,Hardware diagnostics,تشخيص الأجهزة,Gauge,explicit audit refinement
+SettingsScreen.java,21,Continuous pages,صفحات مستمرة,PageScroll,explicit audit refinement
+SettingsScreen.java,21,Expanded toolbar,شريط موسع,ToolbarCompact,explicit audit refinement
+SettingsScreen.java,21,Toolbar at bottom,الشريط في الأسفل,ToolbarPosition,explicit audit refinement
+SettingsScreen.java,21,Favorite pens,الأقلام المفضلة,,unmapped label (may be explanatory text)
+SettingsScreen.java,21,Left-handed alignment,محاذاة لليد اليسرى,ToolbarAlign,explicit
+SettingsScreen.java,22,Library layout,عرض المكتبة,,unmapped label (may be explanatory text)
+SettingsScreen.java,22,Grid,شبكة,LayoutGrid,explicit
+SettingsScreen.java,22,List,قائمة,LayoutList,explicit
+SettingsScreen.java,23,Import PDF,استيراد PDF,FileDown,explicit
+SettingsScreen.java,24,Open Study Hub,فتح مركز الدراسة,GraduationCap,explicit audit refinement
+SettingsScreen.java,25,Performance profile,ملف الأداء,Gauge,explicit audit refinement
+SettingsScreen.java,25,Balanced,متوازن,Scale,explicit
+SettingsScreen.java,25,Battery Saver,توفير البطارية,BatteryLow,explicit
+SettingsScreen.java,25,High Performance,أداء عالٍ,Zap,explicit
+SettingsScreen.java,25,Low Memory,ذاكرة منخفضة,MemoryStick,explicit
+SettingsScreen.java,25,Performance profile,ملف الأداء,Gauge,explicit audit refinement
+SettingsScreen.java,25,Balanced,متوازن,Scale,explicit
+SettingsScreen.java,25,Battery Saver,توفير البطارية,BatteryLow,explicit
+SettingsScreen.java,25,High Performance,أداء عالٍ,Zap,explicit
+SettingsScreen.java,25,Low Memory,ذاكرة منخفضة,MemoryStick,explicit
+SettingsScreen.java,25,Back up workspace,نسخ مساحة العمل احتياطيًا,DatabaseBackup,explicit audit refinement
+SettingsScreen.java,25,Restore workspace,استعادة مساحة العمل,ArchiveRestore,explicit audit refinement
+SettingsScreen.java,26,Motion,الحركة,MotionReduced,explicit
+SettingsScreen.java,26,Full,كاملة,,unmapped label (may be explanatory text)
+SettingsScreen.java,26,Reduced,مخففة,,unmapped label (may be explanatory text)
+SettingsScreen.java,26,Disabled,معطلة,,unmapped label (may be explanatory text)
+SettingsScreen.java,26,Motion,الحركة,MotionReduced,explicit
+SettingsScreen.java,26,Full animations,حركة كاملة,,unmapped label (may be explanatory text)
+SettingsScreen.java,26,Reduced motion,حركة مخففة,MotionReduced,explicit
+SettingsScreen.java,26,Animations disabled,إيقاف الحركة,,unmapped label (may be explanatory text)
+SettingsScreen.java,26,App language,لغة التطبيق,Languages,explicit audit refinement
+SettingsScreen.java,26,Language,اللغة,Languages,explicit
+SettingsScreen.java,26,Left-handed alignment,محاذاة لليد اليسرى,ToolbarAlign,explicit
+SettingsScreen.java,27,Diameter and behavior,القطر وطريقة المسح,,unmapped label (may be explanatory text)
+SplitPicker.java,14,Notebook,دفتر,NotebookText,explicit audit refinement
+SplitPicker.java,14, pages, صفحات,,unmapped label (may be explanatory text)
+SplitPicker.java,14,Open Split View,فتح عرض مقسّم,OpenTwo,explicit
+SplitPicker.java,14,Open Split View,فتح عرض مقسّم,OpenTwo,explicit
+SplitPicker.java,14,Cancel,إلغاء,X,explicit
+SplitPicker.java,19,Search documents or folders,ابحث عن المستندات أو المجلدات,Search,explicit audit refinement
+SplitPicker.java,20,All documents,كل المستندات,,unmapped label (may be explanatory text)
+SplitPicker.java,20,Folders,المجلدات,Folder,explicit
+SplitPicker.java,21,Recently opened,آخر فتح,,unmapped label (may be explanatory text)
+SplitPicker.java,21,Open tabs,التبويبات المفتوحة,TabStack,explicit audit refinement
+SplitPicker.java,21,Notebooks,الدفاتر,,unmapped label (may be explanatory text)
+SplitPicker.java,21,PDF documents,ملفات PDF,,unmapped label (may be explanatory text)
+SplitPicker.java,21,Favorites,المفضلة,Star,explicit
+SplitPicker.java,21,Folders,المجلدات,Folder,explicit
+SplitPicker.java,22,Notebook,دفتر,NotebookText,explicit audit refinement
+SplitPicker.java,22, pages, صفحات,,unmapped label (may be explanatory text)
+SplitPicker.java,23,No matching documents,لا توجد مستندات مطابقة,,unmapped label (may be explanatory text)
+SplitPicker.java,24,All documents,كل المستندات,,unmapped label (may be explanatory text)
+SplitPicker.java,24,Filter,تصفية,ListFilter,explicit
+SplitPicker.java,25,All folders,جميع المجلدات,,unmapped label (may be explanatory text)
+SplitPicker.java,25,Browse folders,استعراض المجلدات,FolderInput,explicit audit refinement
+SplitPicker.java,25,Folders,المجلدات,Folder,explicit
+SplitPicker.java,25,All documents,كل المستندات,,unmapped label (may be explanatory text)
+SplitPicker.java,27,Notebook,دفتر,NotebookText,explicit audit refinement
+SplitPicker.java,27, pages, صفحات,,unmapped label (may be explanatory text)
+SplitPicker.java,27,Select,اختيار,SquareCheck,explicit
+SplitPicker.java,27,Open beside,فتح بجانب,OpenTwo,explicit audit refinement
+SplitPicker.java,27,Cancel,إلغاء,X,explicit
+SplitPicker.java,28,New notebook,دفتر جديد,BookPlus,explicit
+SplitPicker.java,28,Import PDF,استيراد PDF,FileDown,explicit
+SplitPicker.java,28,Restore previous split,استعادة العرض السابق,SplitTwo,explicit audit refinement
+SplitPicker.java,29,Select first document,اختر المستند الأول,,unmapped label (may be explanatory text)
+SplitPicker.java,29,Select second document,اختر المستند الثاني,,unmapped label (may be explanatory text)
+SplitPicker.java,29,Cancel,إلغاء,X,explicit
+SplitWorkspace.java,16,Drag to resize; double-tap to swap,اسحب لتغيير الحجم؛ اضغط مرتين للتبديل,,unmapped label (may be explanatory text)
+StudyHub.java,16,Toggle sidebar,القائمة الجانبية,ToolbarVisibility,explicit audit refinement
+StudyHub.java,16,STUDY HUB,مركز الدراسة,GraduationCap,explicit
+StudyHub.java,16,"Focus, learn, retain",ركّز، تعلّم، تذكّر,,unmapped label (may be explanatory text)
+StudyHub.java,16,"Flashcards, focus sessions and your study materials.",بطاقات المراجعة وجلسات التركيز ومواد الدراسة.,,unmapped label (may be explanatory text)
+StudyHub.java,18,General,عام,,unmapped label (may be explanatory text)
+StudyHub.java,20,Focus timer,مؤقت التركيز,Timer,explicit
+StudyHub.java,20,Start,ابدأ,Play,explicit
+StudyHub.java,20,Reset,إعادة ضبط,ListRestart,explicit
+StudyHub.java,20,Duration,المدة,,unmapped label (may be explanatory text)
+StudyHub.java,21,Today's focus,تركيز اليوم,,unmapped label (may be explanatory text)
+StudyHub.java,21, due cards · , بطاقات مستحقة · ,,unmapped label (may be explanatory text)
+StudyHub.java,21, total, إجمالي,,unmapped label (may be explanatory text)
+StudyHub.java,21,Review now,راجع الآن,TapeReview,explicit audit refinement
+StudyHub.java,21,Study Tape review,مراجعة أشرطة المذاكرة,TapeReview,explicit
+StudyHub.java,21,Create Study Tape in a document first,أنشئ شريط مذاكرة في مستند أولاً,,unmapped label (may be explanatory text)
+StudyHub.java,21,Study Tape,شريط المذاكرة,StudyTape,explicit
+StudyHub.java,22,Pause,إيقاف مؤقت,Pause,explicit
+StudyHub.java,22,Resume,استئناف,Play,explicit
+StudyHub.java,22,Start next session,ابدأ الجلسة التالية,Timer,explicit audit refinement
+StudyHub.java,22,Start,ابدأ,Play,explicit
+StudyHub.java,22,Stop,إيقاف,Square,explicit
+StudyHub.java,22,Reset,إعادة ضبط,ListRestart,explicit
+StudyHub.java,22, min · Duration, دقيقة · المدة,,unmapped label (may be explanatory text)
+StudyHub.java,22, min · , دقيقة · ,,unmapped label (may be explanatory text)
+StudyHub.java,22, sessions, جلسات,,unmapped label (may be explanatory text)
+StudyHub.java,23,Flashcard decks,مجموعات المراجعة,Flashcard,explicit audit refinement
+StudyHub.java,23,New flashcard,بطاقة جديدة,FlashcardAdd,explicit audit refinement
+StudyHub.java,24,Create a card to start a study deck.,أنشئ بطاقة لبدء مجموعة دراسة.,,unmapped label (may be explanatory text)
+StudyHub.java,24, cards · , بطاقات · ,,unmapped label (may be explanatory text)
+StudyHub.java,24, due, مستحقة,,unmapped label (may be explanatory text)
+StudyHub.java,25,Math Studio,استوديو الرياضيات,SquareRadical,explicit audit refinement
+StudyHub.java,25,Open,فتح,OpenDocument,explicit
+StudyHub.java,26,My notebooks,دفاتري,,unmapped label (may be explanatory text)
+StudyHub.java,26,New notebook,دفتر جديد,BookPlus,explicit
+StudyHub.java,29,Review,مراجعة,,unmapped label (may be explanatory text)
+StudyHub.java,29,Edit,تعديل,SquarePen,explicit
+StudyHub.java,29,Open source note,فتح الملاحظة المصدر,SmartReference,explicit audit refinement
+StudyHub.java,29,Delete,حذف,Trash2,explicit
+StudyHub.java,30,Study set,مجموعة دراسة,,unmapped label (may be explanatory text)
+StudyHub.java,30,Question,السؤال,,unmapped label (may be explanatory text)
+StudyHub.java,30,Answer,الإجابة,,unmapped label (may be explanatory text)
+StudyHub.java,30,Flashcard,بطاقة مراجعة,Flashcard,explicit audit refinement
+StudyHub.java,30,Save,حفظ,Save,explicit
+StudyHub.java,30,Card saved,تم حفظ البطاقة,,unmapped label (may be explanatory text)
+StudyHub.java,30,Cancel,إلغاء,X,explicit
+StudyHub.java,31,You're caught up,أنهيت المراجعة,,unmapped label (may be explanatory text)
+StudyHub.java,31,No cards are due right now.,لا توجد بطاقات مستحقة الآن.,,unmapped label (may be explanatory text)
+StudyHub.java,31,Done,تم,Check,explicit
+StudyHub.java,32,Reveal answer,إظهار الإجابة,Eye,explicit
+StudyHub.java,32,Review,مراجعة,,unmapped label (may be explanatory text)
+StudyHub.java,32,I knew it,عرفت الإجابة,,unmapped label (may be explanatory text)
+StudyHub.java,32,Again,إعادة,,unmapped label (may be explanatory text)
+StudyHub.java,34,No linked notebook,لا توجد ملاحظة مرتبطة,,unmapped label (may be explanatory text)
+StudyHub.java,34,Notebook is in Trash,الدفتر في المحذوفات,,unmapped label (may be explanatory text)
+StudyHub.java,16,list,,LayoutList,direct icon
+StudyHub.java,20,play,,Play,direct icon
+StudyHub.java,20,reset,,ListRestart,direct icon
+StudyHub.java,23,plus,,Plus,direct icon
+StudyHub.java,26,plus,,Plus,direct icon
+ToolCenter.java,23,Draw around the ink,ارسم حول الحبر,,unmapped label (may be explanatory text)
+ToolCenter.java,24,Tools,الأدوات,ToolCenter,explicit
+ToolCenter.java,24,Close,إغلاق,X,explicit
+ToolCenter.java,24,Search tools,ابحث عن أداة,Search,explicit
+ToolCenter.java,24,Remove favorite,إزالة المفضلة,StarOff,explicit
+ToolCenter.java,24,Favorite tool,تفضيل الأداة,Star,explicit
+ToolCenter.java,24,Pin to toolbar,تثبيت في الشريط,Pin,explicit
+ToolCenter.java,24,Unpin toolbar tool,إلغاء تثبيت الأداة,PinOff,explicit audit refinement
+ToolCenter.java,24,All,الكل,,unmapped label (may be explanatory text)
+ToolCenter.java,24,Write,كتابة,PenTool,explicit
+ToolCenter.java,24,Insert,إدراج,Plus,explicit
+ToolCenter.java,24,Study,دراسة,GraduationCap,explicit
+ToolCenter.java,24,Edit,تحرير,SquarePen,explicit
+ToolCenter.java,24,View,عرض,ViewOptions,explicit
+ToolCenter.java,24,Settings,إعدادات,Settings,explicit
+ToolCenter.java,24,close,,X,direct icon
+TrashOperations.java,6,Select all,تحديد الكل,ListChecks,explicit
+TrashOperations.java,6, items, عناصر,,unmapped label (may be explanatory text)
+TrashOperations.java,6,Restore selected,استعادة المحدد,ArchiveRestore,explicit audit refinement
+TrashOperations.java,6,Delete selected,حذف المحدد,Trash2,explicit audit refinement
+TrashOperations.java,6,Trash options,خيارات المهملات,Ellipsis,explicit audit refinement
+TrashOperations.java,6,Restore all,استعادة الكل,ArchiveRestore,explicit audit refinement
+TrashOperations.java,6,Empty Trash,إفراغ المهملات,TrashPermanent,explicit audit refinement
+TrashOperations.java,7,Select documents first,حدد المستندات أولاً,,unmapped label (may be explanatory text)
+TrashOperations.java,7,Delete permanently?,حذف نهائي؟,TrashPermanent,explicit audit refinement
+TrashOperations.java,7,The selected ,سيتم حذف ,,unmapped label (may be explanatory text)
+TrashOperations.java,7, document(s) and local annotations will be permanently deleted. This cannot be undone., مستند وتعليقاته المحلية نهائياً. لا يمكن التراجع.,,unmapped label (may be explanatory text)
+TrashOperations.java,7,Delete permanently,حذف نهائياً,TrashPermanent,explicit
+TrashOperations.java,7,Cancel,إلغاء,X,explicit
+TrashOperations.java,8,Updating Trash…,تحديث المهملات…,,unmapped label (may be explanatory text)
+TrashOperations.java,6,more,,Ellipsis,direct icon

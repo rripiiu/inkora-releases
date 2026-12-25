@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class ReviewScheduleTest {public static void main(String[] args){long now=1000;if(ReviewSchedule.interval(0,true)!=1||ReviewSchedule.interval(10,true)!=20||ReviewSchedule.interval(40,true)!=60||ReviewSchedule.due(now,10,false)!=now+600000||ReviewSchedule.due(now,1,true)!=now+2*ReviewSchedule.DAY)throw new AssertionError("schedule");System.out.println("PASS: review intervals, retry, due date, cap");}}

@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class NavigationHistoryTest {public static void main(String[] args){NavigationHistory<String> h=new NavigationHistory<>(16);for(int i=0;i<10000;i++){h.push("home");if(!"home".equals(h.pop())||h.size()!=0)throw new AssertionError();}for(int i=0;i<200;i++)h.push("destination"+i);if(h.size()!=16||!"destination199".equals(h.pop()))throw new AssertionError();System.out.println("PASS: 10,000 push/back cycles and bounded 200-destination stress");}}

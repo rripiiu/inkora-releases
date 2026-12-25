@@ -1,0 +1,17 @@
+<resources>
+    <string name="accent_color">Accent color</string>
+    <string name="color_current">Current</string>
+    <string name="color_new">New</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturation</string>
+    <string name="color_brightness">Brightness</string>
+    <string name="color_invalid">Enter six hexadecimal digits, e.g. #EAB308</string>
+    <string name="color_apply">Apply</string>
+    <string name="ui_cancel">Cancel</string>
+    <string name="study_start">Start session</string>
+    <string name="study_review">Review flashcards</string>
+    <string name="split_all">All documents</string>
+    <string name="split_title">Open in Split View</string>
+    <string name="split_recent">Recently opened</string>
+    <string name="split_search">Search documents or folders</string>
+</resources>

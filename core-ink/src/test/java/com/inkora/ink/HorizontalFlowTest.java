@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class HorizontalFlowTest {public static void main(String[] args){Viewport v=new Viewport();v.zoom(2,0,0);v.pan(-1200,40);Viewport.Point a=v.toScreen(844+50,100);if(!v.rebasePageHorizontal(1,3,844))throw new AssertionError();Viewport.Point b=v.toScreen(50,100);if(Math.abs(a.x()-b.x())>.001||Math.abs(a.y()-b.y())>.001)throw new AssertionError();v.setLocks(Viewport.HORIZONTAL);if(v.rebasePageHorizontal(2,3,844))throw new AssertionError();System.out.println("PASS: horizontal page rebase preserves screen coordinates and respects axis lock");}}

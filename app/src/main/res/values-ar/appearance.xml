@@ -1,0 +1,17 @@
+<resources>
+    <string name="accent_color">اللون المميز</string>
+    <string name="color_current">الحالي</string>
+    <string name="color_new">الجديد</string>
+    <string name="color_hue">درجة اللون</string>
+    <string name="color_saturation">التشبع</string>
+    <string name="color_brightness">السطوع</string>
+    <string name="color_invalid">أدخل ست خانات مثل ‎#EAB308</string>
+    <string name="color_apply">تطبيق</string>
+    <string name="ui_cancel">إلغاء</string>
+    <string name="study_start">بدء جلسة</string>
+    <string name="study_review">مراجعة البطاقات</string>
+    <string name="split_all">جميع المستندات</string>
+    <string name="split_title">فتح في العرض المقسّم</string>
+    <string name="split_recent">فُتحت مؤخرًا</string>
+    <string name="split_search">ابحث عن مستندات أو مجلدات</string>
+</resources>

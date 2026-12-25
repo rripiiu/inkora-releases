@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.inkora.penslotstest">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="31"/>
+    <application android:label="INKORA surface verification"/>
+    <instrumentation android:name=".SurfaceProbe" android:targetPackage="com.inkora.app"/>
+    <instrumentation android:name=".PenSlotProbe" android:targetPackage="com.inkora.app"/>
+</manifest>

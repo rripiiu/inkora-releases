@@ -1,0 +1,7 @@
+package com.inkora.ink;
+import java.util.*;
+public final class SmartShapeTest {
+ static List<SmartShape.Point> poly(double... points){List<SmartShape.Point> p=new ArrayList<>();for(int i=2;i<points.length;i+=2)for(int j=0;j<=12;j++){double t=j/12.;p.add(new SmartShape.Point(points[i-2]+(points[i]-points[i-2])*t,points[i-1]+(points[i+1]-points[i-1])*t));}return p;}
+ static void expect(String kind,List<SmartShape.Point> p){SmartShape.Result r=SmartShape.recognize(p,30,false);if(r==null||!kind.equals(r.kind))throw new AssertionError(kind+" got "+(r==null?"null":r.kind));}
+ public static void main(String[] args){expect("line",poly(0,0,30,2,60,-2,100,3));expect("rectangle",poly(0,0,120,2,120,70,1,70,0,0));expect("square",poly(0,0,80,1,81,80,0,80,0,0));expect("triangle",poly(0,90,50,0,100,90,0,90));expect("arrow",poly(0,50,100,50,80,35,100,50,80,65));List<SmartShape.Point> circle=new ArrayList<>();for(int i=0;i<=80;i++){double a=i*Math.PI/40;circle.add(new SmartShape.Point(50+40*Math.cos(a),50+40*Math.sin(a)));}expect("circle",circle);List<SmartShape.Point> ellipse=new ArrayList<>();for(int i=0;i<=80;i++){double a=i*Math.PI/40;ellipse.add(new SmartShape.Point(60+55*Math.cos(a),50+25*Math.sin(a)));}expect("ellipse",ellipse);if(SmartShape.recognize(poly(0,0,3,2,1,4,0,0),30,false)!=null)throw new AssertionError("punctuation");System.out.println("PASS: line, rectangle, square, triangle, circle, ellipse, arrow, small punctuation rejection");}
+}

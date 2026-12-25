@@ -1,0 +1,7 @@
+# Android 14 test harness
+
+This optional instrumentation package is separate from the product and excluded from the app APK. Run only with a disposable emulator and synthetic test data. The driver changes local appearance preferences and can open or manipulate actual notebooks. Sign the test package with the same certificate as the application under test.
+
+Supply the series argument to am instrument on com.inkora.qa/.Screens. Semicolon-separated commands operate on the running Activity. Labels dispatch performClick on the matching control. A pair of integer coordinates dispatches a touch gesture in screen space to the current window. A dash dismisses an overlay, a plus prefix captures the attached window views, and a tilde waits in milliseconds. The docs command selects the first available notebook in the active Split View list. An exclamation mark attempts ten sequences of five section changes. A percent prefix selects locale and appearance via saved preferences and rebuilds the activity content. This latter path validates rendering, not the settings controls used to change language.
+
+The log and JPEG window captures are written under files/checks in the disposable app sandbox. Validate each capture and check for missed actions or exceptions. The JPEGs preserve live Android View content and window positions, without OS bars or compositor-only effects. They do not verify frame timing, physical input, or hardware composition. Use adb screencap for full display checks.

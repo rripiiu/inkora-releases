@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.inkora.qa">
+<uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34" />
+<application android:label="Inkora UI tests"/>
+<instrumentation android:name="com.inkora.qa.Screens" android:targetPackage="com.inkora.app"/>
+</manifest>

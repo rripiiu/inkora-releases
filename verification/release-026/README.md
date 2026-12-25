@@ -1,0 +1,3 @@
+Instrumentation sources for the 0.9.26 release checks.
+
+Build ScrollProbe.java with AndroidManifest.xml, and build Screens.java separately with UI-AndroidManifest.xml as its AndroidManifest.xml. Sign both instrumentations with the same certificate as the product. Use a disposable Android emulator with synthetic notebooks. The scroll test dispatches a slow swipe, a fast swipe, and a reverse swipe at each zoom level, collecting Android FrameMetrics and app PSS. The UI test writes the live Android window views and its action log to the target sandbox. See the adjacent scroll and UI measurement documentation for invocation and sampling details.

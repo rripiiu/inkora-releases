@@ -1,0 +1,74 @@
+AdaptiveViewportTest passed
+PASS-AdaptiveViewportTest.java
+PASS: independent horizontal/vertical locks, legacy complete lock
+PASS-AxisLockTest.java
+PASS: 100,000 history pushes, weighted budget and eviction
+PASS-BoundedHistoryTest.java
+CaptureGeometryTest passed
+PASS-CaptureGeometryTest.java
+PASS: redundant capsule rejection, overlapping non-contained masks retained
+PASS-EraseCoverageTest.java
+PASS: partial eraser segment intersection, miss, dot
+PASS-EraseMathTest.java
+PASS: 10,000 indexed strokes/queries, 174724 candidates versus 100,000,000 full scan; 96dp zoom-invariant diameter
+PASS-EraserSpatialTest.java
+FloatingToolbarBoundsTest passed
+PASS-FloatingToolbarBoundsTest.java
+FluidBrushTest PASS: 15 distinct width/density signatures, pressure, direction, tilt
+PASS-FluidBrushTest.java
+FolderPathsTest passed
+PASS-FolderPathsTest.java
+PASS: horizontal page rebase preserves screen coordinates and respects axis lock
+PASS-HorizontalFlowTest.java
+ImageGeometryTest passed
+PASS-ImageGeometryTest.java
+ImmersiveEditorTest passed: gesture exclusivity, bounded placement, viewport locks, adjacent writing and palm policy
+PASS-ImmersiveEditorTest.java
+InfiniteGridTest passed: 20,000 signed-coordinate entries / 1,000 queries, 1107 candidates
+PASS-InfiniteGridTest.java
+PASS: exact RGB/HEX values and HSV primaries, purple, opacity
+PASS-InkColorTest.java
+PASS: strict input denies finger, mouse, unknown; stylus and eraser accepted
+PASS-InputPolicyTest.java
+PASS: calculator precedence, powers, functions, degrees, invalid result
+PASS-MathExpressionTest.java
+PASS: 10,000 synthetic navigation/back cycles; duplicate and stale completion rejected
+PASS-NavigationGateTest.java
+PASS: 10,000 push/back cycles and bounded 200-destination stress
+PASS-NavigationHistoryTest.java
+NavigationOwnershipTest PASS: pen ownership, rejected contact lifetime, pinch centroid and viewport lock
+PASS-NavigationOwnershipTest.java
+PASS: 500 pages, 10000 committed stroke references, one dirty page
+PASS-PageDiffTest.java
+PASS: page stack, flush seams, gap hit test, end geometry
+PASS-PageFlowTest.java
+PagePullTest PASS: slow same-gesture pull, one release, threshold reversal, cancellation and fling rejection
+PASS-PagePullTest.java
+PASS: standard A4/Letter physical dimensions and validated custom dimensions
+PASS-PaperSizeTest.java
+PASS: 12 distinct width/density signatures
+PASS-PenDynamicsTest.java
+PASS: exactly three independent slots, global/local and highlighter isolation, opacity preservation
+PASS-QuickSettingsTest.java
+RadialLayoutTest PASS: 6000 pane/edge configurations, neutral zone, no overlap, selection, stationary tolerance
+PASS-RadialLayoutTest.java
+PASS: review intervals, retry, due date, cap
+PASS-ReviewScheduleTest.java
+PASS: segment crossing, stroke radius, miss
+PASS-SelectionMathTest.java
+SideDockGeometryTest passed
+PASS-SideDockGeometryTest.java
+PASS: line, rectangle, square, triangle, circle, ellipse, arrow, small punctuation rejection
+PASS-SmartShapeTest.java
+PASS: 500 independent split viewport resizes, pages, locks
+PASS-SplitViewportTest.java
+PASS: smoothing off, jitter reduction, corner preservation, straight line, pressure curve
+PASS-StrokeMathTest.java
+StudyIntelligenceTest passed
+PASS-StudyIntelligenceTest.java
+PASS: swept footprint clips middle, preserves ends, fast swipe gap-free, intersection
+PASS-SweepMathTest.java
+ToolbarLayoutTest passed
+PASS-ToolbarLayoutTest.java
+PASS: full lock, restore, transforms, unlock, partial locks, invalid input
+PASS-ViewportTest.java

@@ -1,0 +1,10 @@
+Kyant0/backdrop v2.0.0
+Copyright 2025 Kyant
+https://github.com/Kyant0/backdrop
+Licensed under the Apache License, Version 2.0.
+
+INKORA's GlassLens adapts the rounded-rectangle signed-distance function and
+circle mapping from backdrop's Shaders.kt, as vendored in BitChord. The
+INKORA variant uses symmetric corners, inward refraction, three color taps,
+and sample coordinates in a padded tile. The platform View integration,
+recorder, highlights, settings, and rendering pipeline were written for INKORA.

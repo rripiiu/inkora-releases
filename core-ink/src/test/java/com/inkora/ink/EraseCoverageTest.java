@@ -1,0 +1,2 @@
+package com.inkora.ink;
+public final class EraseCoverageTest{public static void main(String[] args){if(!SweepMath.covers(0,0,100,0,12,20,0,80,0,12))throw new AssertionError();if(SweepMath.covers(0,0,100,0,12,20,2,80,2,12))throw new AssertionError();if(!SweepMath.covers(0,0,100,0,12,20,2,80,2,10))throw new AssertionError();System.out.println("PASS: redundant capsule rejection, overlapping non-contained masks retained");}}

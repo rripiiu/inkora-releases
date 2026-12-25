@@ -1,0 +1,26 @@
+package com.inkora.app;
+
+import android.content.Context;
+import android.graphics.*;
+import android.view.*;
+import android.widget.TextView;
+import android.os.SystemClock;
+import java.util.Locale;
+
+/** Full writable-area grid; raw and corrected traces come from the same actual event sequence. */
+final class StylusDiagnostics extends View {
+    final TextView output;final Paint p=new Paint(Paint.ANTI_ALIAS_FLAG);final Path rawPath=new Path(),processedPath=new Path();final StylusAudit audit=new StylusAudit();final int accent,background;final boolean ar;float minimum=Float.MAX_VALUE,maximum=0;long start;int pointer=-1;boolean hover,canceled,correction=true;String device="",tool="";float pressure,tilt,orientation,x,y;
+    StylusDiagnostics(Context c,TextView output,int accent,int background,boolean ar){super(c);this.output=output;this.accent=accent;this.background=background;this.ar=ar;setContentDescription(ar?"شبكة تشخيص القلم 100 منطقة":"100-region stylus diagnostic grid");setFocusable(true);}
+    @Override protected void onSizeChanged(int w,int h,int ow,int oh){super.onSizeChanged(w,h,ow,oh);audit.resize(w,h,getResources().getDisplayMetrics().density);rawPath.reset();processedPath.reset();pointer=-1;refresh();}
+    void reset(){audit.reset();rawPath.reset();processedPath.reset();minimum=Float.MAX_VALUE;maximum=0;start=0;hover=canceled=false;pointer=-1;refresh();invalidate();}
+    void refresh(){output.setText(String.format(Locale.US,"%s %d/100  ·  %s %d  ·  %s %d\n%s %.1f ms / %d ms · %s %.2f–%.2f\n%s · %s · X %.0f Y %.0f · Tilt %.2f / %.2f",ar?"التغطية":"Coverage",audit.covered(),ar?"العينات":"Samples",audit.samples,ar?"التصحيحات":"Repairs",audit.corrected,ar?"تأخر وصول الحدث":"Event delivery",audit.meanLatency(),audit.latencyMax,ar?"الضغط":"Pressure",minimum==Float.MAX_VALUE?0:minimum,maximum,device,tool,x,y,tilt,orientation));}
+    void meta(MotionEvent e,int i){int kind=e.getToolType(i);tool=kind==MotionEvent.TOOL_TYPE_STYLUS?"Stylus":kind==MotionEvent.TOOL_TYPE_ERASER?"Eraser":kind==MotionEvent.TOOL_TYPE_FINGER?"Finger":"Other";device=e.getDevice()==null?"Unknown":e.getDevice().getName();pressure=e.getPressure(i);tilt=e.getAxisValue(MotionEvent.AXIS_TILT,i);orientation=e.getOrientation(i);x=e.getX(i);y=e.getY(i);}
+    void sample(float x,float y,float pressure,long time,long arrival){if(Float.isFinite(pressure)){minimum=Math.min(minimum,pressure);maximum=Math.max(maximum,pressure);}audit.sample(x,y,pressure,time,arrival,correction);}
+    void paths(){rawPath.reset();processedPath.reset();for(int j=0;j<audit.trace.points.size();j++){Notebook.Sample r=audit.trace.rawPoints.get(j),q=audit.trace.points.get(j);if(j==0){rawPath.moveTo(r.x,r.y);processedPath.moveTo(q.x,q.y);}else{rawPath.lineTo(r.x,r.y);processedPath.lineTo(q.x,q.y);}}}
+    @Override public boolean onHoverEvent(MotionEvent e){if(e.getPointerCount()>0){hover=true;meta(e,0);refresh();}return true;}
+    @Override public boolean onTouchEvent(MotionEvent e){int action=e.getActionMasked(),i=e.getActionIndex();long arrival=SystemClock.uptimeMillis();if(action==MotionEvent.ACTION_DOWN){pointer=e.getPointerId(i);audit.begin();start=e.getEventTime();canceled=false;}else if(action==MotionEvent.ACTION_POINTER_DOWN&&(e.getToolType(i)==MotionEvent.TOOL_TYPE_STYLUS||e.getToolType(i)==MotionEvent.TOOL_TYPE_ERASER)){int old=e.findPointerIndex(pointer);if(old<0||e.getToolType(old)==MotionEvent.TOOL_TYPE_FINGER){pointer=e.getPointerId(i);audit.begin();start=e.getEventTime();}}
+        int k=e.findPointerIndex(pointer);if(k>=0&&(action==MotionEvent.ACTION_MOVE||action==MotionEvent.ACTION_DOWN||action==MotionEvent.ACTION_POINTER_DOWN&&e.getPointerId(i)==pointer)){meta(e,k);for(int h=0;h<e.getHistorySize();h++)sample(e.getHistoricalX(k,h),e.getHistoricalY(k,h),e.getHistoricalPressure(k,h),e.getHistoricalEventTime(h),arrival);sample(e.getX(k),e.getY(k),e.getPressure(k),e.getEventTime(),arrival);paths();}
+        if(action==MotionEvent.ACTION_CANCEL){pointer=-1;canceled=true;}else if((action==MotionEvent.ACTION_POINTER_UP||action==MotionEvent.ACTION_UP)&&e.getPointerId(i)==pointer){pointer=-1;canceled|=android.os.Build.VERSION.SDK_INT>=33&&(e.getFlags()&MotionEvent.FLAG_CANCELED)!=0;}refresh();postInvalidateOnAnimation();return true;}
+    String report(){return audit.report()+"\nDevice: "+device+"; tool: "+tool+"; hover: "+hover+"; canceled: "+canceled+"; pressure "+minimum+"–"+maximum+"; protection: "+correction+"\nAndroid model: "+android.os.Build.MODEL;}
+    @Override protected void onDraw(Canvas c){c.drawColor(background);float cw=getWidth()/10f,ch=getHeight()/10f;p.setStyle(Paint.Style.FILL);p.setTextSize(Math.min(cw,ch)*.22f);for(int i=0;i<100;i++){int col=i%10,row=i/10;float l=col*cw,t=row*ch;long count=audit.visits[i],fix=audit.repairs[i];p.setColor(count==0?0x00000000:fix>0?0x66ef6671:0x3057b98c);c.drawRect(l,t,l+cw,t+ch,p);p.setColor(0xff8390a0);c.drawText(String.valueOf(i+1),l+4,t+p.getTextSize()+3,p);}p.setStrokeWidth(1);p.setColor(0x668390a0);for(int i=0;i<=10;i++){c.drawLine(i*cw,0,i*cw,getHeight(),p);c.drawLine(0,i*ch,getWidth(),i*ch,p);}p.setStyle(Paint.Style.STROKE);p.setStrokeCap(Paint.Cap.ROUND);p.setStrokeJoin(Paint.Join.ROUND);p.setStrokeWidth(5);p.setColor(0xffef6671);c.drawPath(rawPath,p);p.setStrokeWidth(2.5f);p.setColor(accent);c.drawPath(processedPath,p);p.setStyle(Paint.Style.FILL);}
+}

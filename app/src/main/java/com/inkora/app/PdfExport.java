@@ -1,0 +1,27 @@
+package com.inkora.app;
+
+import android.graphics.*;
+import android.graphics.pdf.*;
+import android.os.ParcelFileDescriptor;
+import java.io.*;
+
+/** Export renderer operates on a committed snapshot, never on the attached live canvas. */
+final class PdfExport {
+    static void writePageImage(OutputStream out,File dir,Notebook book,InkView ink)throws Exception{
+        int index=book.viewport.state().page();ink.exportPage=index;
+        try(PdfRenderer source=new PdfRenderer(ParcelFileDescriptor.open(new File(dir,book.pdf),ParcelFileDescriptor.MODE_READ_ONLY));PdfRenderer.Page page=source.openPage(index)){
+            int w=page.getWidth(),h=page.getHeight();float scale=Math.min(3,2048f/Math.max(w,h));
+            Bitmap b=Bitmap.createBitmap(Math.max(1,Math.round(w*scale)),Math.max(1,Math.round(h*scale)),Bitmap.Config.ARGB_8888);
+            try{b.eraseColor(Color.WHITE);page.render(b,null,null,PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY);Canvas c=new Canvas(b);c.scale(b.getWidth()/(float)w,b.getHeight()/(float)h);
+                for(ImageObject o:book.imagePage(index)){Bitmap image=ImageStore.decode(dir,o.asset,2048);if(image==null)throw new IOException("Missing image asset");try{o.draw(c,image,new Paint(3));o.drawInk(c,ink,image);}finally{image.recycle();}}
+                HighlighterLayer.committed(ink,c,book.pages.get(index),index);ink.drawTextObjects(c,index);StudyObject.draw(c,book,index,new Paint(3),ink.arabic);if(!b.compress(Bitmap.CompressFormat.PNG,100,out))throw new IOException("Image export failed");
+            }finally{b.recycle();}
+        }finally{ink.professional.clear();ink.eraseMasks.clear();ink.boundsCache.clear();}
+    }
+    static void writeBoard(OutputStream out,File directory,Notebook book,InkView ink,RectF region,boolean png)throws Exception{RectF b=new RectF(region);b.inset(-12,-12);float scale=Math.min(2,2048f/Math.max(1,Math.max(b.width(),b.height())));int w=Math.max(1,Math.round(b.width()*scale)),h=Math.max(1,Math.round(b.height()*scale));Bitmap bitmap=null;PdfDocument pdf=null;try{Canvas c;PdfDocument.Page page=null;if(png){bitmap=Bitmap.createBitmap(w,h,Bitmap.Config.ARGB_8888);c=new Canvas(bitmap);}else{pdf=new PdfDocument();page=pdf.startPage(new PdfDocument.PageInfo.Builder(w,h,1).create());c=page.getCanvas();}c.drawColor(ink.paperColor());c.scale(scale,scale);c.translate(-b.left,-b.top);c.clipRect(b);for(ImageObject o:book.imagePage(0)){Bitmap im=ImageStore.decode(directory,o.asset,2048);if(im==null)continue;try{o.draw(c,im,new Paint(Paint.ANTI_ALIAS_FLAG|Paint.FILTER_BITMAP_FLAG));o.drawInk(c,ink,im);}finally{im.recycle();}}HighlighterLayer.committed(ink,c,book.pages.get(0),0);ink.drawTextObjects(c,0);StudyObject.draw(c,book,0,new Paint(Paint.ANTI_ALIAS_FLAG),ink.arabic);if(png){if(!bitmap.compress(Bitmap.CompressFormat.PNG,100,out))throw new IOException("PNG export failed");}else{pdf.finishPage(page);pdf.writeTo(out);}}finally{if(bitmap!=null)bitmap.recycle();if(pdf!=null)pdf.close();ink.professional.clear();ink.boundsCache.clear();}}
+    static void write(OutputStream out,File directory,Notebook book,InkView ink,boolean appearance,boolean single)throws Exception{write(out,directory,book,ink,appearance,single,null);}
+    static void write(OutputStream out,File directory,Notebook book,InkView ink,boolean appearance,boolean single,java.util.Set<Integer> selection)throws Exception{if(book.infinite){writeBoard(out,directory,book,ink,ink.infiniteBoard.bounds(ink),false);return;}
+        PdfRenderer source=null;PdfDocument document=new PdfDocument();ink.originalExport=!appearance;
+        try{if(!book.pdf.isEmpty())source=new PdfRenderer(ParcelFileDescriptor.open(new File(directory,book.pdf),ParcelFileDescriptor.MODE_READ_ONLY));int start=single?book.viewport.state().page():0,end=single?start+1:book.pages.size();for(int i=start;i<end;i++){if(selection!=null&&!selection.contains(i))continue;ink.exportPage=i;Bitmap b=null;int w=book.exportWidth,h=book.exportHeight;try{if(source!=null){try(PdfRenderer.Page p=source.openPage(i)){w=p.getWidth();h=p.getHeight();float scale=Math.min(2f,1600f/Math.max(w,h));b=Bitmap.createBitmap(Math.max(1,(int)(w*scale)),Math.max(1,(int)(h*scale)),Bitmap.Config.ARGB_8888);b.eraseColor(Color.WHITE);p.render(b,null,null,PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY);}}PdfDocument.Page page=document.startPage(new PdfDocument.PageInfo.Builder(w,h,i+1).create());Canvas c=page.getCanvas();if(b!=null){c.drawColor(Color.WHITE);Paint paint=new Paint(Paint.FILTER_BITMAP_FLAG);if(appearance)paint.setColorFilter(ink.pdfFilter());c.drawBitmap(b,null,new Rect(0,0,w,h),paint);}else{c.scale(w/(float)book.paperWidth,h/(float)book.paperHeight);c.clipRect(0,0,book.paperWidth,book.paperHeight);ink.drawPaper(c,book.paperWidth,book.paperHeight);}boolean adapt=book.adaptive;if(!appearance)book.adaptive=false;try{for(ImageObject o:book.imagePage(i)){Bitmap image=ImageStore.decode(directory,o.asset,2048);if(image==null)throw new IOException("Missing image asset");try{o.draw(c,image,new Paint(Paint.ANTI_ALIAS_FLAG|Paint.FILTER_BITMAP_FLAG));o.drawInk(c,ink,image);}finally{image.recycle();}}HighlighterLayer.committed(ink,c,book.pages.get(i),i);ink.drawTextObjects(c,i);StudyObject.draw(c,book,i,new Paint(Paint.ANTI_ALIAS_FLAG),ink.arabic);}finally{book.adaptive=adapt;}document.finishPage(page);}finally{if(b!=null)b.recycle();}}document.writeTo(out);}finally{if(source!=null)source.close();document.close();ink.professional.clear();ink.eraseMasks.clear();ink.boundsCache.clear();}
+    }
+}

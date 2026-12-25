@@ -1,0 +1,3 @@
+package com.inkora.ink;
+import java.util.*;
+public final class QuickSettingsTest {public static void main(String[] a){Set<String> keys=new HashSet<>();for(boolean local:new boolean[]{false,true})for(boolean h:new boolean[]{false,true})for(int i=0;i<3;i++)if(!keys.add(QuickSettings.colorKey("n1",local,h,i)))throw new AssertionError("collision");if(QuickSettings.withColor(0x66123456,0xffabcdef)!=0x66abcdef)throw new AssertionError("opacity changed");if(QuickSettings.widthKey(0,0).equals(QuickSettings.widthKey(2,0)))throw new AssertionError("pen widths collide");System.out.println("PASS: exactly three independent slots, global/local and highlighter isolation, opacity preservation");}}

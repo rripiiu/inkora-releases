@@ -1,0 +1,19 @@
+INKORA 0.9.17.1 third-party components
+
+PDFBox-Android 2.0.27.0 (Tom Roush and contributors; Apache License 2.0).
+https://github.com/TomRoush/PdfBox-Android
+Upstream Apache PDFBox notice is included.
+
+Bouncy Castle bcprov, bcpkix and bcutil jdk15to18 1.72 (Bouncy Castle contributors).
+https://www.bouncycastle.org/
+License is included as BouncyCastle-LICENSE.html.
+
+Tesseract4Android standard 4.9.0 (Adaptech and contributors; Apache License 2.0),
+including its Tesseract, Leptonica, JPEG and PNG native components.
+https://github.com/adaptech-cz/Tesseract4Android
+https://github.com/tesseract-ocr/tesseract
+Corresponding upstream license texts are included.
+
+Tesseract tessdata_fast Arabic and English LSTM models (Apache License 2.0).
+https://github.com/tesseract-ocr/tessdata_fast
+These models operate locally and no recognition image or text is sent to a cloud service.
